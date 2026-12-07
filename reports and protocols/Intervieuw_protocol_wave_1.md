@@ -45,7 +45,12 @@ De respondenten van dit onderzoek zijn personen die gitaar willen leren.
 De systemen worden apart getest en beoordeeld. De feedback zal vooral in de vorm zijn van voor- en nadelen.
 
 ### INTRODUCTIE
+Alvast bedankt voor je deelname aan het interview / prototype test.
 
+Voor het vak projectgebruiksgericht ontwerpen wordt er een slim product ontworpen dat het leerproces verbeterd van gitaarspelen. We hopen een product te maken dat mensen aanstuurd te willen leren gitaar spelen en de drang naar levenslang leren verhoogt. Deze interviews worden afgenomen om te weten te komen wat de aangenaamste manier is om dit te behalen voor de leerling.
+
+In dit interview zijn we vooral gericht op het testen van de beste methode om ledjes te integreren, ter visuele ondersteuning. We hebben 3 aparte methoden geprototyped. We gaan ze alle 3 één voor één laten testen, en een paar vragen stellen over uw feedback.
+Om de prototype testen vast te leggen worden ze gefilmd. Er wordt bij deze toestemming gevraagd of dat mag? In geen van de video's wordt het gezicht gefilmd, maar enkel de interactie met het prototype.
 
 
 ### CONTEXTUELE VRAGEN
