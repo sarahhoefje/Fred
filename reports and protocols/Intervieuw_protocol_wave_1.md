@@ -3,14 +3,14 @@
 ## PROJECT INFORMATIE
 
 **Projectnaam:**  Fred
-Voor het project rond levenslang leren onderzoeken wij of er een manier is waarop iemand op een eenvoudigere en duidelijkere manier gitaar kan leren spelen. 
+ 
 
 **Intervieuwers:**  Julia Thijssen, Sarah Verhoeven, Evy Joos
 
 ---
 
 ## DOELSTELLING EN KADERING
-
+Voor het project rond levenslang leren onderzoeken wij of er een manier is waarop iemand op een eenvoudigere en duidelijkere manier gitaar kan leren spelen.
 
 ---
 
