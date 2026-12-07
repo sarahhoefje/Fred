@@ -8,6 +8,8 @@ Wat wilde je bereiken in deze fase?
 Welke deelvragen moesten hiervoor beantwoord worden?
 
 In deze fase waren we opzoek naar de beste manier om feedback te kunnen genereeren tijdens het spelen van gitaar. Hierbij werd er vooral gekeken naar waar en op welke manier er nood is aan feedback tijdens het spelen. Hiervoor zijn er een aantal intervieuws uitgevoerd om een beter zicht te krijgen over de struikelpunten bij gitaar leren spelen.
+
+
 ## Materiaal & methoden
 Hoe onderzocht je dit? Wees volledig.  
 Leg uit en toon welke prototypes gemaakt werden en hoe deze helpen om de onderzoeksvragen te beantwoorden (benoemen wat je aftoetst & link naar design requirements).   
@@ -15,7 +17,10 @@ Leg uit welke testen werden uitgevoerd.
 Link naar je volledige protocol voor meer informatie.
 
 Om te kunnen onderzoeken wat de beste manier zou zijn hebben we eerst nagedacht over de mogelijke opties. Daaruit hebben we er 3 gekozen om mee verder te gaan. 
-
+<figure style= "text-align: center;">
+    <img src="../img/20261122_184002402_iOS.heic" alt="Schets" width = "800">
+    <figcaption style= "text-align: center;"><sub><em>Figuur 1: schets </en></sub></figcaption>
+</figure>
 Bij het eerste prototype worden er ledlichtjes in de quitaar geplaatst. Deze geven dan aan waar de persoon hun vingers moet plaasen om een akkoord of lied te spelen. Hierdoor weet de gebruiker rapper waar de vingers gebplaats moeten worden en kan er sneller gefocused worden op het verbeteren van de vinger- en polshouding. Hierbij gaat er dan ook gebruik gemaakt worden van druk- of geluidsensoren die weten wanneer je de noot of akkoord gespeeld hebt zodat je feedback kan ontvangen van de manier waarop je gespeeld hebt en je verder door kan naar het voldende.
 
 
