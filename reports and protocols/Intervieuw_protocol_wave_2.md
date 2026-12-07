@@ -11,7 +11,7 @@ Voor het vak projectgebruiksgericht ontwerpen wordt er een slim product ontworpe
 ---
 
 ## DOELSTELLING EN KADERING
-In de discovery-fase was besloten om ledjes te verwerken in de gitaar voor visuele ondersteuning van de vingerpositioneering. Om dat concreter te maken wordt er onderzocht wat de beste manier is om de ledjes te verwerken. Er wordt hierbij vooral gericht op zichtbaarheid vanaf het perspectief van de speler. Er werden 3 methoden bedacht, zodat de respondenten makkelijker een bepaald oordeel of keuze kunnen vergelijken.
+In de discovery-fase en uit wave 1 was besloten om ledjes te verwerken in de gitaar voor visuele ondersteuning van de vingerpositioneering. Om dat concreter te maken wordt er onderzocht wat de beste manier is om de ledjes te verwerken. Er wordt hierbij vooral gericht op zichtbaarheid vanaf het perspectief van de speler. Er werden 3 methoden bedacht, zodat de respondenten makkelijker een bepaald oordeel of keuze kunnen vergelijken.
 
 We lieten de respondenten de 3 prototypes testen en over elks feedback te generen. 
 De interviews worden gefilmd en de feedback wordt genoteerd. De interviews duren maximaal 10 minuten.
