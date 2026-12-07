@@ -19,6 +19,8 @@ In wave 1 zijn we op zoek gegaan naar systemen om feedback en ondersteuning te g
   
 3. Ledjes in de gitaar. Visuele ondersteuning van waar de vingers moeten staan om een bepaald akkoord te spelen. 
 
+We lieten de respondenten de 3 prototypes testen en over elks feedback te generen. 
+De interviews worden gefilmd en de feedback wordt genoteerd. De interviews duren maximaal 10 minuten.
 
 ---
 
