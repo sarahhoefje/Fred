@@ -10,7 +10,13 @@
 ---
 
 ## DOELSTELLING EN KADERING
-Voor het project rond levenslang leren onderzoeken wij of er een manier is waarop iemand op een eenvoudigere en duidelijkere manier gitaar kan leren spelen. 
+In wave 1 zijn we op zoek gegaan naar systemen om feedback en ondersteuning te genereren tijdens het spelen van gitaar. Dit bestond uit verschillende concepten: 
+
+1. De Manus-Gloves. Dit omvat een handschoen waarmee de positioneering van de vingers zéér nauwkeurig wordt vastgelegd. De feedback kan gegenereerd worden op basis van hoe juist de positie van de vingers aangenomen wordt. Ook de drukmeeting van hoe hard er gedrukt wordt zou hierin verwerkt kunnen worden.
+   
+2. Een add-on. Een hulpstuk dat op-en-af de gitaar gezet kan worden. De add-on komt onder de snaren te liggen. De feedback kan worden gegenereerd op basis van druksensoren in de add-on. De feedback en ondersteuning kan worden meegegeven aan de hand van licht. 
+  
+3. Ledjes in de gitaar. Visuele ondersteuning van waar de vingers moeten staan om een bepaald akkoord te spelen. 
 
 
 ---
@@ -28,12 +34,12 @@ De respondenten van dit onderzoek zijn personen die gitaar willen leren.
 ---
 
 ## ONDERZOEKSVRAAG
- 
+ Welk systeem is het meest aangenaam om te gebruiken tijdens het gitaarspelen?
 
 ---
 
 ## DISCUSSIEGIDS
-
+De systemen worden apart getest en beoordeeld. De feedback zal vooral in de vorm zijn van voor- en nadelen.
 
 ### INTRODUCTIE
 
