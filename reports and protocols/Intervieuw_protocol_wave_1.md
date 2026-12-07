@@ -2,10 +2,11 @@
 
 ## PROJECT INFORMATIE
 
-**Projectnaam:**  Fred
+**Projectnaam:**  Fred - Project Gebruiksgericht Ontwerpen
+Voor het vak projectgebruiksgericht ontwerpen wordt er een slim product ontworpen dat het leerproces verbeterd van gitaarspelen. We hopen een product te maken dat mensen aanstuurd te willen leren gitaar spelen en de drang naar levenslang leren verhoogt. Deze interviews worden afgenomen om te weten te komen wat de aangenaamste manier is om dit te behalen voor de leerling.
  
 
-**Intervieuwers:**  Julia Thijssen, Sarah Verhoeven, Evy Joos
+**Intervieuwers:**  Julia Thijssen, Sarah Verhoeven, Evy Joos - studenten Industrieel Ontwerpen Ugent
 
 ---
 
