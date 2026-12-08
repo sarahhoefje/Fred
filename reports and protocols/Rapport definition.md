@@ -3,10 +3,10 @@
 
 ## ONDERZOEKSVRAGEN
 
-Bij **Wave 1** zijn we op zoek gegaan naar de beste manier om feedback en ondersteuning te genereren tijdens het spelen van gitaar. Hierbij stond de volgende onderzoeksvraag centraal:
+Bij **Wave 1** zijn we op zoek gegaan naar de beste manier om feedback en ondersteuning te genereren tijdens het spelen van gitaar. Hierbij stond de volgende onderzoeksvraag centraal: "Welk systeem is het meest aangenaam om te gebruiken tijdens het gitaarspelen?".
 
 
-Bij **Wave 2** zijn we verdergegaan met de meest veelbelovende methode uit Wave 1. Hierop hebben we verschillende iteraties gemaakt om te onderzoeken welke methode het beste werkt.
+Bij **Wave 2** zijn we verdergegaan met de meest veelbelovende methode uit Wave 1. Hierop hebben we verschillende iteraties gemaakt om te onderzoeken welke methode het beste werkt. Hierbij staar de onderzoeksvraag: "Op welke manier kunnen de ledjes worden geplaatst in of aan de gitaar, dat het zicht voor de speler duidelijk is?" centraal.
 
 ## ONDERZOEKSMETHODE
 
@@ -38,11 +38,11 @@ Hierbij is ook de felheid van de ledjes belangrijk. Wanneer het te felle ledjes 
   <img src="../img/add-on zijkant.jpg" height="200">
   <img src="../img/Aad-on bovenkant.jpg" height="200">
 </div>
-Tijdens het prototypen van de add-on merkten we al snel dat het concept niet ging werken, omdat de haalbaarheid vrij klein is. De add-on mag niet hoger komen dan de fret, wat betekend dat het enorm dun zou moeten zijn. Als het dikker is dan de fret (of al in de buurt komt van de hoogte van de fret) wordt de snaar op de add-on gedrukt. Als de snaar op de add-on gedrukt zou worden, moet er harder gedrukt worden om de snaar op de fret te drukken. Maar daarnaast zou de add-on er van slijten en uiteraard de klank verhinderd worden.
+Tijdens het prototypen van de add-on merkten we al snel dat het concept niet ging werken, omdat de haalbaarheid vrij klein is. De add-on mag niet hoger komen dan het fretdraadje, wat betekend dat het enorm dun zou moeten zijn. Als het dikker is dan de  (of al in de buurt komt van de hoogte van het fretdraadje) wordt de snaar op de add-on gedrukt. Als de snaar op de add-on gedrukt zou worden, moet er harder gedrukt worden om de snaar op het fretdraadje te drukken. Maar daarnaast zou de add-on er van slijten en uiteraard de klank verhinderd worden.
 
-Er is dus besloten dat deze oplossing uitgesloten wordt omdat het niet haalbaar is om er ledjes en andere elektronica in te verwerken. De hoogte van de fret is tussen de 0.9 en 1.4 mimimeter, de gemiddelde hoogte van een ledstrip zonder beschermlaag erop is 1.5 mimimeter. Dit zou dus niet werken aangezien de ledjes boven de fret uitkomen. 
+Er is dus besloten dat deze oplossing uitgesloten wordt omdat het niet haalbaar is om er ledjes en andere elektronica in te verwerken. De hoogte van het fretdraadje is tussen de 0.9 en 1.4 mimimeter, de gemiddelde hoogte van een ledstrip zonder beschermlaag erop is 1.5 mimimeter. Dit zou dus niet werken aangezien de ledjes boven het fretdraadje uitkomen. 
 
-Als de vakjes tussen de frets (de nek van de gitaar zelf) bijvoorbeeld verlaagd zouden worden, om te zorgen dat de bovenkant van de add-on lager ligt dan de fret-hoogte, zou de add-on wel werken maar wordt het voordeel van de add-on weggenomen. Namelijk dat er geen nieuwe gitaar moet worden gekocht of de gitaar aangepast zou moeten worden. Om de vakjes te verlagen, wordt de gitaar aangepast. Dit is dus niet gewenst. Slijtage zou in dit geval ook nogsteeds een rol kunnen spelen.
+Als de vakjes tussen de frets (de nek van de gitaar zelf) bijvoorbeeld verlaagd zouden worden, om te zorgen dat de bovenkant van de add-on lager ligt dan de -hoogte, zou de add-on wel werken maar wordt het voordeel van de add-on weggenomen. Namelijk dat er geen nieuwe gitaar moet worden gekocht of de gitaar aangepast zou moeten worden. Om de vakjes te verlagen, wordt de gitaar aangepast. Dit is dus niet gewenst. Slijtage zou in dit geval ook nogsteeds een rol kunnen spelen.
 
 Hier werd er wel vermeld door de respondenten dat ze het een voordeel vinden dat ze geen nieuwe gitaar moeten aankopen, omdat de add-on afneembaar is. Maar als er bij verdere uitwerking van andere systemen besloten wordt om druksensoren (of dergelijke) in de gitaar te verwerken, maakt het niet meer uit of de ledjes afneembaar zijn of niet, omdat ze dan net zo goed in de gitaar verwerkt kunnen worden. 
 
@@ -71,13 +71,18 @@ Uit wave 1 hebben we besloten om verder te gaan op de ledjes in de gitaar. Hoewe
 
 Bij deze wave zin we vooral opzoek gegaan naar de beste manier om de ledjes te integreeren in de gitaar en zijn we al opzoek gegaan naar mogelijke manieren om feedback te genereren. 
 
-### 1. LED-lichtjes in de gitaar
+### 1. LED-lichtjes in de gitaar of een ledstrip
+Bij deze prototypes was het vooral belangrijk om te kijken naar de halbaarheid. Hierbij werden twee opties vergeleken: een ledstrip en losse leds.
+Losse leds bieden als voornaamste voordeel dat je ze direct op de exacte positie in elk vakje kunt plaatsen, wat handig is omdat de vakjes op een gitaarhals steeds smaller worden en dat ronde leds netter in boorgaatjes passen. In de praktijk weegt dit echter niet op tegen het enorme aantal draden dat hiervoor nodig is.
+Een ledstrip biedt daarom een veel praktischer alternatief. Omdat de leds al onderling met elkaar verbonden zijn, neemt het geheel aanzienlijk minder ruimte in voor bedrading en bespaart het veel montagetijd. Hoewel de strip mogelijk op maat geknipt moet worden om de krimpende fret-afstanden te volgen, bleek deze optie voor het prototype veruit het meest haalbaar.
 
-### 2. LED-strip op de gitaar
 
-### 3. Positie van de lichtjes
+### 2. Positie van de lichtjes
+Met dit prototype was het belangrijk om te onderzoeken hoe de positie van de leds de vingerplaatsing van de gebruiker beïnvloedt. Voor een zuivere klank zonder rammelende snaren (fret buzz) moet je tijdens het gitaarspelen je vinger zo dicht mogelijk tegen het onderste fretdraadje plaatsen, zonder erop te drukken. We wilden daarom testen welke positie in het vakje het meest intuïtief werkt en de juiste speeltechniek stimuleert. Onderaan (net voor het fretdraadjedraadje): De speler plaatst zijn vinger direct op de juiste plek, maar dekt het lampje wel af zodra de snaar wordt ingedrukt. In het midden: Dit sluit aan bij traditionele positiestippen en biedt een goed compromis tussen zichtbaarheid en oriëntatie, al kan het beginners verleiden hun vinger te ver van het fretdraadje te zetten. Bovenaan (net na het vorige fretdraadje): Het lampje blijft tijdens het spelen maximaal zichtbaar, maar het risico bestaat dat de speler zijn vinger onbewust te hoog in het vakje plaatst, wat een slechtere klank oplevert.
 
-### 4. Druksensoren
+### 3. Druksensoren
+Om al eens te kijken naar mogelijke opties om feedback te genereren, hebben we al eens gekeken naar druksensoren. Bla bla bla over de druksensoren.
+Hiermee kunnen we weten wanneer er een snaar wordt ingedrukt en kunnen bijvoorbeeld tijdens het spelen van een liedje de volgende ledjes opgelicht worden. Hierdoor kan er ook geweten worden of er genoeg druk op de snaren wordt uitgeoefend.
 ---
 
 # CONCLUSIE
