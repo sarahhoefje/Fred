@@ -71,9 +71,10 @@ Uit wave 1 hebben we besloten om verder te gaan op de ledjes in de gitaar. Hoewe
 
 Bij deze wave zin we vooral opzoek gegaan naar de beste manier om de ledjes te integreeren in de gitaar en zijn we al opzoek gegaan naar mogelijke manieren om feedback te genereren. 
 <div align="center">
-  <img src="../" height="200">
-  <img src="../img/Schets handschoen.jpg" height="200">
-  <img src="../img/Schets ledjes.jpg" height="200">
+  <img src="../img/schets fret schuin.jpg" height="200">
+  <img src="../img/schets ledjes bovenaan.jpg" height="200">
+  <img src="../img/schets ledjes onderaan.jpg" height="200">
+  <img src="../img/schets ledstrip.jpg" height="200">
 </div>
 
 ### 1. LED-lichtjes in de gitaar of een ledstrip
