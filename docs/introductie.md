@@ -20,4 +20,4 @@ Maak gebruik van bronverwijzingen ([zie APA stijl](https://www.scribbr.nl/catego
 
 [← Terug naar hoofdpagina](../README.md) · [Methodologie →](methodologie.md)
 [^1]: Thomas, T., & Ritter, A. (2022). Wandering & sundowning in dementia. _Practical Neurology, 21_(3), 36–44.
-
+[^1]: Nagpurkar, V., Pattankar, N., Nayak, T., D’Souza, A., & Henriques, N. (2023). GuitarGuru: A Realtime Guitar Chords Detection System. International Conference on Communication System, Computing and IT Applications (CSCITA), 107-112. https://doi.org/10.1109/cscita55725.2023.10104798
