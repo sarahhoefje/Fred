@@ -53,6 +53,10 @@ Tijdens het uittesten van de handschoenen werd al snel duidelijk dat het ideaal 
 
 Ook kan het idee van een handschoen aangepast worden naargelang ons project. Er zou dus bijvoorbeeld een druksensor aan de vingertop verwerkt kunnen worden om de drukkracht op de snaren te meten en om na te gaan of een foute snaar wordt aangeraakt tijdens het spelen.
 
+<div align="center">
+  <img src="../img/Manus gloves gebruiker.jpg" height="200">
+  <img src="../img/Manus gloves data.png" height="200">
+</div>
 Dit zijn we gaan testen bij de gebruikers. Het bleek niet ideaal om vinger-positie op deze manier vast te leggen tijdens het spelen van gitaar. Doordat de sensoren op de zijkant van de vingertoppen (ongeveer op de nagel) zitten wordt het lastig om gitaar te spelen. Hierdoor wordt makkelijk **een foute snaar aangeraakt** wat niet gewenst is. Doordat de sensor op de vingertoppen zit wordt ook **het zicht belemmerd**. Hierdoor zie je minder of je je vinger op de juiste plaats positioneerd.
 Het gevoel van een handschoen aanhebben was ook niet aangenaam vonden vele. De directe verbinding tussen de vingers en snaren wordt wegenomen. Een paar zagen dit als een nadeel; de stof **voelt niet fijn aan** om mee te spelen. Daarnaast zal de stof ook zeer snel ervan **slijten**. Het is onhandig om met veel sensoren op je hand te moeten gitaar spelen. Niet enkel door het **extra gewicht**, maar ook omdat je niet tussendoor je bladmuziek (of iets in de app of dergelijke) makkelijk kan veranderen. Je kunt **moeilijker iets tussendoor doen** tijdens het gitaar spelen waar je 2 handen voor nodig hebt. Het idee van een handschoen aan te hoeven doen, lijkt vervelend als je snel even gitaar wilt spelen. 
 Ook is het vervelend dat de **batterijduur relatief kort** is. Je kan nammelijk maar 30 minuten spelen zonder dat de handschoenen opgeladen moeten worden. Wat wel kan is verder spelen terwijl dat de handschoenen aan het opladen zijn maar dat is ook onhandig aangezien er dan kabel in de weg zit waardoor je minder bewegingsvrijheid hebt. 
@@ -74,9 +78,22 @@ Bij deze wave zin we vooral opzoek gegaan naar de beste manier om de ledjes te i
 </div>
 
 ### 1. LED-lichtjes in de gitaar of een ledstrip
-Bij deze prototypes was het vooral belangrijk om te kijken naar de halbaarheid. Hierbij werden twee opties vergeleken: een ledstrip en losse leds.
+<div align="center">
+  <img src="../img/ledjes karton bovenkant.jpg" height="200">
+  <img src="../img/ledjes hout bovenkant.jpg" height="200">
+  <img src="../img/ledstrip bovenkant.jpg" height="200">
+  <img src="../img/ledsteip zijkant.jpg" height="200">
+</div>
+Bij deze prototypes was het vooral belangrijk om te kijken naar de haalbaarheid. Hierbij werden twee opties vergeleken: een ledstrip en losse leds.
 Losse leds bieden als voornaamste voordeel dat je ze direct op de exacte positie in elk vakje kunt plaatsen, wat handig is omdat de vakjes op een gitaarhals steeds smaller worden en dat ronde leds netter in boorgaatjes passen. In de praktijk weegt dit echter niet op tegen het enorme aantal draden dat hiervoor nodig is.
 Een ledstrip biedt daarom een veel praktischer alternatief. Omdat de leds al onderling met elkaar verbonden zijn, neemt het geheel aanzienlijk minder ruimte in voor bedrading en bespaart het veel montagetijd. Hoewel de strip mogelijk op maat geknipt moet worden om de krimpende fret-afstanden te volgen, bleek deze optie voor het prototype veruit het meest haalbaar.
+<div align="center">
+  <img src="../img/uitholling felle ledjes bovenkant.jpg" height="200">
+  <img src="../img/uitholling felle ledjes zijkant.jpg" height="200">
+  <img src="../img/uitholling zachte ledjes bovenkant.jpg" height="200">
+  <img src="..//img/uitholling zachte ledjes zijkant.jpg" height="200">
+</div>
+Om de zichtbaar heid te verhogen hebben we ook gekeken naar hoe we de nek van de gitaar kunnen aanpassen om de zichtbaarheid van de ledjes te verbeteren. Hiervoor hebben we een afschuining gemaakt hierdoor kan je elk ledje op een duidelijke manier zien. 
 
 
 ### 2. Positie van de lichtjes
@@ -90,4 +107,48 @@ Hiermee kunnen we weten wanneer er een snaar wordt ingedrukt en kunnen bijvoorbe
 # CONCLUSIE
 Uit wave 1 hebben we besloten om verder te gaan op het eerste 
 
+# WAVE 3
 
+## IDEEGENERATIE
+<div align="center">
+  <img src="../img/papier app p1.jpg" height="200">
+  <img src="../img/papier app p2.jpg" height="200">
+  <img src="../img/papier app p3.jpg" height="200">
+  <img src="../img/papier app p4.jpg" height="200">
+  <img src="../img/papier app p5.jpg" height="200">
+</div>
+Voor de interface was het belangrijkste doel om feedback te kunnen genereeren. Hierbij was het belangrijk dat je duidelijk kon n-zien als je een akkoord of lied speelt wanneer je fout bent. 
+
+## EERSTE INTERFACE
+<div align="center">
+  <img src="../img/Interface 1 p1.png" height="200">
+  <img src="../img/Interface 1 p2.png" height="200">
+  <img src="../img/Interface 1 p3.png" height="200">
+  <img src="../img/Interface 1 p4.png" height="200">
+  <img src="../img/Interface 1 p5.png" height="200">
+  <img src="../img/Interface 1 p6.png" height="200">
+</div>
+
+Tijdens de gebruikerstesten werd de eerste versie van de interface over het algemeen niet positief ervaren. Vooral het gebrek aan focus op feedback en de onduidelijke structuur van de interface kwamen sterk naar voren.
+Gebruikers vonden het niet duidelijk welke acties ze konden ondernemen wanneer ze zich op het startscherm bevonden. De interface werd eerder omschreven als een zwak navigatiescherm dan als een nuttige functie. Wanneer de app wordt geopend, krijgen gebruikers bovendien niet het gevoel dat ze daadwerkelijk gitaar leren spelen maar eerder gewoon liedjes kunnen spelen.
+Een aspect dat wel positief werd onthaald, is het bijhouden van de scores en de vooruitgang. Hierdoor kunnen gebruikers opvolgen hoe ver ze staan in hun leerproces. Dit kan vooral een meerwaarde zijn voor competitief ingestelde gebruikers die zichzelf willen uitdagen of met anderen willen vergelijken. Hoewel deze functie niet voor iedereen noodzakelijk is, kan ze voor een bepaalde gebruikers motiverend werken. De functie 'Meet Your Jam Buddy' werd daarentegen eerder als nutteloos ervaren. 
+Ook de gebruikte teksten en titels kregen kritiek. De motiverende quotes werden als betuttelend en kinderachtig beschouwd.
+Daarnaast kwamen er vragen naar boven over de manier waarop de app het niveau van een gebruiker bepaalt. Het is belangrijk dat de interface zich aanpast aan verschillende ervaringsniveaus, zodat zowel beginners als gevorderde gitaristen de app op een relevante manier kunnen gebruiken.
+Ook de werking van de verschillende interacties was onvoldoende duidelijk. Gebruikers konden niet alle mogelijke interacties goed doorlopen en hadden vragen over de gevolgen van hun acties. Zo was het bijvoorbeeld niet duidelijk welke feedback ze krijgen wanneer ze een nummer fout spelen en wat er gebeurt wanneer ze het juist spelen.
+
+Op basis van de feedback uit de gebruikerstesten kwamen verschillende verbeterpunten naar voren:
+
+- **Personalisatie op basis van niveau:** De interface moet zich aanpassen aan het niveau en de voorkennis van de gebruiker. Er moet bijvoorbeeld een onderscheid zijn tussen gebruikers die al noten en akkoorden kennen en gebruikers die hier nog mee moeten leren werken.
+- **Meer focus op feedback:** De app moet gerichte feedback geven tijdens en na het spelen van een nummer. Gebruikers moeten duidelijk begrijpen wat goed gaat en waar ze nog aan moeten werken.
+- **Duidelijkere opvolging van vooruitgang:** Het moet eenvoudiger zijn om de eigen vooruitgang en evolutie te bekijken.
+- **Moeilijkheidsgraad bij liedjes:** Liedjes moeten een duidelijke moeilijkheidsgraad krijgen. Daarnaast zou een filter handig zijn waarmee gebruikers nummers kunnen selecteren op basis van de akkoorden die ze al beheersen.
+- **Leren lezen van tabs en akkoorden:** De app moet gebruikers ondersteunen bij het leren lezen en begrijpen van gitaartabs en akkoorden.
+- **Aanpasbare afspeelsnelheid:** Het moet mogelijk zijn om liedjes trager af te spelen, afhankelijk van het niveau en het tempo van de gebruiker.
+- **Gepersonaliseerde oefeningen:** Op basis van de feedback na het spelen van een nummer moet de app relevante oefeningen voorstellen. Wanneer een gebruiker bijvoorbeeld een nummer te traag speelt, kan de app een oefening voorstellen om de speelsnelheid te verbeteren.
+- **Duidelijkere bladmuziek:** De noten, akkoorden en andere muzikale informatie moeten visueel duidelijker worden weergegeven.
+
+Ook de visuele stijl van de eerste interface werd niet positief onthaald. Verschillende gebruikers vonden de vormgeving eerder kinderachtig. De stijl sluit daardoor onvoldoende aan bij de verwachtingen van gebruikers die op een meer volwassen en professionele manier gitaar willen leren spelen.
+De nieuwe interface moet daarom een meer volwassen en aantrekkelijke uitstraling krijgen, waarbij gebruiksvriendelijkheid en duidelijkheid centraal staan.
+
+## TWEEDE INTERFACE
+## CONCLUSIE
