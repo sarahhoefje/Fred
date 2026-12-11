@@ -2,15 +2,25 @@
 
 ## PROJECT INFORMATIE
 
-**Projectnaam:**  Fred
+**Projectnaam:**  Fred - Project Gebruiksgericht Ontwerpen
+Voor het vak projectgebruiksgericht ontwerpen wordt er een slim product ontworpen dat het leerproces verbeterd van gitaarspelen. We hopen een product te maken dat mensen aanstuurd te willen leren gitaar spelen en de drang naar levenslang leren verhoogt. Deze interviews worden afgenomen om te weten te komen wat de aangenaamste manier is om dit te behalen voor de leerling.
  
 
-**Intervieuwers:**  Julia Thijssen, Sarah Verhoeven, Evy Joos
+**Intervieuwers:**  Julia Thijssen, Sarah Verhoeven, Evy Joos - studenten Industrieel Ontwerpen Ugent
 
 ---
 
 ## DOELSTELLING EN KADERING
-Voor het project rond levenslang leren onderzoeken wij of er een manier is waarop iemand op een eenvoudigere en duidelijkere manier gitaar kan leren spelen.
+In wave 1 zijn we op zoek gegaan naar systemen om feedback en ondersteuning te genereren tijdens het spelen van gitaar. Dit bestond uit verschillende concepten: 
+
+1. De Manus-Gloves. Dit omvat een handschoen waarmee de positioneering van de vingers zéér nauwkeurig wordt vastgelegd. De feedback kan gegenereerd worden op basis van hoe juist de positie van de vingers aangenomen wordt. Ook de drukmeeting van hoe hard er gedrukt wordt zou hierin verwerkt kunnen worden.
+   
+2. Een add-on. Een hulpstuk dat op-en-af de gitaar gezet kan worden. De add-on komt onder de snaren te liggen. De feedback kan worden gegenereerd op basis van druksensoren in de add-on. De feedback en ondersteuning kan worden meegegeven aan de hand van licht. 
+  
+3. Ledjes in de gitaar. Visuele ondersteuning van waar de vingers moeten staan om een bepaald akkoord te spelen. 
+
+We lieten de respondenten de 3 prototypes testen en over elks feedback te generen. 
+De interviews worden gefilmd en de feedback wordt genoteerd. De interviews duren maximaal 10 minuten.
 
 ---
 
@@ -18,23 +28,29 @@ Voor het project rond levenslang leren onderzoeken wij of er een manier is waaro
 
 De respondenten van dit onderzoek zijn personen die gitaar willen leren. 
 
-| Pseudonym | Respondent type | Interview datum | Interview locatie |
-|---|---|---|---|
-| | | | |
-| | | | |
-| | | | |
+| pseudonym | Interview datum | Interview locatie |
+| student 1 |  | school |
+| student 2 |  | school |
+| student 3 |  | School |
+| student 4 |  | School |
 
 ---
 
 ## ONDERZOEKSVRAAG
-
+ Welk systeem is het meest aangenaam om te gebruiken tijdens het gitaarspelen?
 
 ---
 
 ## DISCUSSIEGIDS
+De systemen worden apart getest en beoordeeld. De feedback zal vooral in de vorm zijn van voor- en nadelen.
 
 ### INTRODUCTIE
+Alvast bedankt voor je deelname aan het interview / prototype test.
 
+Voor het vak projectgebruiksgericht ontwerpen wordt er een slim product ontworpen dat het leerproces verbeterd van gitaarspelen. We hopen een product te maken dat mensen aanstuurd te willen leren gitaar spelen en de drang naar levenslang leren verhoogt. Deze interviews worden afgenomen om te weten te komen wat de aangenaamste manier is om dit te behalen voor de leerling.
+
+In dit interview zijn we vooral gericht op het testen van de beste methode om ledjes te integreren, ter visuele ondersteuning. We hebben 3 aparte methoden geprototyped. We gaan ze alle 3 één voor één laten testen, en een paar vragen stellen over uw feedback.
+Om de prototype testen vast te leggen worden ze gefilmd. Er wordt bij deze toestemming gevraagd of dat mag? In geen van de video's wordt het gezicht gefilmd, maar enkel de interactie met het prototype.
 
 
 ### CONTEXTUELE VRAGEN
