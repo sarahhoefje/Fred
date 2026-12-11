@@ -151,4 +151,6 @@ Ook de visuele stijl van de eerste interface werd niet positief onthaald. Versch
 De nieuwe interface moet daarom een meer volwassen en aantrekkelijke uitstraling krijgen, waarbij gebruiksvriendelijkheid en duidelijkheid centraal staan.
 
 ## TWEEDE INTERFACE
+
+
 ## CONCLUSIE
