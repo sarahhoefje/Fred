@@ -17,7 +17,7 @@ In wave 1 zijn we op zoek gegaan naar systemen om feedback en ondersteuning te g
    
 2. Een add-on. Een hulpstuk dat op-en-af de gitaar gezet kan worden. De add-on komt onder de snaren te liggen. De feedback kan worden gegenereerd op basis van druksensoren in de add-on. De feedback en ondersteuning kan worden meegegeven aan de hand van licht. 
   
-3. Ledjes in de gitaar. Visuele ondersteuning van waar de vingers moeten staan om een bepaald akkoord te spelen. 
+3. Leds in de gitaar. Visuele ondersteuning van waar de vingers moeten staan om een bepaald akkoord te spelen. 
 
 We lieten de respondenten de 3 prototypes testen en over elks feedback te generen. 
 De interviews worden gefilmd en de feedback wordt genoteerd. De interviews duren maximaal 10 minuten.
@@ -54,9 +54,23 @@ Om de prototype testen vast te leggen worden ze gefilmd. Er wordt bij deze toest
 
 
 ### CONTEXTUELE VRAGEN
+**Algemene vragen** (gesteld bij elke test)
+ Zou je dit willen gebruiken tijdens het gitaar spelen? 
+ Waarom wel/niet? Wat houdt je tegen of waarom vindt je het juist een voordeel?
 
+ **Test 1: Manus-Gloves**
+  Vindt je het idee van een handschoen aan te moeten doen om gitaar te spelen erg?
+  Nu je de handschoen aan hebt, is het gevoel van de handschoen op de snaren of in het algemeen storenend?
+  Belemmerd de handschoen de mogelijkheid om snel te spelen of akkoordwisselingen te doen?
 
+ **Test 2: Add-on**
+  Hierover zijn geen uitgebreide vragen gesteld omdat al snel bleek dat deze oplossing op vlak van haalbaarheid niet mogelijk is.
 
+ **Test 3: Leds in de gitaar**
+  Is het duidelijk/onduidelijk waar de vingers gezet moeten worden?
+  Zijn de leds goed zichtbaar?
+  Denk je dat het tijdens het spelen van een liedje nogsteeds duidelijk is?
+  
 ---
 
 ## BRONNEN
