@@ -98,10 +98,12 @@ Boverstaande afbeeldingen geven meerdere mogelijkheiden weer.
   <img src="../img/ledjes hout bovenkant.jpg" height="200">
   <img src="../img/ledstrip bovenkant.jpg" height="200">
   <img src="../img/ledsteip zijkant.jpg" height="200">
+  <img src="../img/Digitale 8 LED - Printplaat.jpeg" height="200">
 </div>
 Bij deze prototypes was het vooral belangrijk om te kijken naar de haalbaarheid. Hierbij werden twee opties vergeleken: een ledstrip en losse leds.
 Losse leds bieden als voornaamste voordeel dat je ze direct op de exacte positie in elk vakje kunt plaatsen, wat handig is omdat de vakjes op een gitaarhals steeds smaller worden en dat ronde leds netter in boorgaatjes passen. In de praktijk weegt dit echter niet op tegen het enorme aantal draden dat hiervoor nodig is.
-Een ledstrip biedt daarom een veel praktischer alternatief. Omdat de leds al onderling met elkaar verbonden zijn, neemt het geheel aanzienlijk minder ruimte in voor bedrading en bespaart het veel montagetijd. Hoewel de strip mogelijk op maat geknipt moet worden om de krimpende fret-afstanden te volgen, bleek deze optie voor het prototype veruit het meest haalbaar.
+Een ledstrip biedt daarom een veel praktischer alternatief. Omdat de leds al onderling met elkaar verbonden zijn, neemt het geheel aanzienlijk minder ruimte in voor bedrading en bespaart het veel montagetijd. Hoewel de strip mogelijk op maat geknipt moet worden om de krimpende fret-afstanden te volgen, bleek deze optie voor het prototype veruit het meest haalbaar. 
+Met een Digitale LED printplaat kunnen alle 8 leds afzonderlijk qua kleur en helderheid kunt aangestuurd worden via slechts één enkele datapin (DIN) van een microcontroller zoals een Arduino, ESP32 of Raspberry Pi. Dit komt omdat elke WS2812B-led een eigen ingebouwde aansturingschip heeft. Deze oplossing is dus ideaal omdat het alle nodige voordelen bezit: de leds kunnen apart worden aangestuurd met maar 1 pin, dus er zijn minder draden nodig. En daarnaast kan het verschillende kleuren aannemen, omdat het RGB leds zijn (rood-groen-blauw en combinaties). Er is nog niet verder gekeken naar hoe het aangesloten moet worden, omdat dit onder elektronica valt, maar er zal hier in het 2de semester verder naar gekeken worden.
 
 
 ### 2. Positie van de lichtjes
