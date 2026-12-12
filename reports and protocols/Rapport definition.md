@@ -8,7 +8,7 @@ Bij **Wave 1** zijn we op zoek gegaan naar de beste manier om feedback en onders
 
 Bij **Wave 2** zijn we verdergegaan met de meest veelbelovende methode uit Wave 1. Hierop hebben we verschillende iteraties gemaakt om te onderzoeken welke methode het beste werkt. Hierbij staar de onderzoeksvraag: "Op welke manier kunnen de ledjes worden geplaatst in of aan de gitaar, dat het zicht voor de speler duidelijk is?" centraal.
 
-Bij **Wave 3** werden interfaces van de app getest. Er zijn een paar verschillende versies met Figma gemaakt, en door gebruikers getest. 
+Bij **Wave 3** werden interfaces van de app getest. Er zijn een paar verschillende versies met Figma gemaakt en door gebruikers getest. 
 
 ## ONDERZOEKSMETHODE
 
@@ -39,6 +39,11 @@ Het belangrijkste om te testen met deze prototypes was de zichtbaarheid.
 Tijdens de testen werd er aangegeven dat de ledjes duidelijk te zien zijn als je de gitaar schuin houdt. De testen werden gedaan met personen die weinig tot geen gitaar ervaring hebben. Hierdoor konden we de mening krijgen van de personen die ook dit product zullen gebruiken. Hoewel het goed is dat ze de ledjes kunnen zien, hangt het af van hoe de gitaar wordt vastgehouden. Een beginner gitaar gaat de gitaar schuiner vasthouden zodat er beter zicht is over de nek, aangezien je op dat moment nog niet zo goed "op gevoel" kunt spelen.
 
 Hierbij is ook de felheid van de ledjes belangrijk. Wanneer het te felle ledjes waren werd er gezegd dat ze hoofdpijn zouden krijgen moesten ze hier lang naar moeten kijken. Maar wanneer er dan minder felle ledjes gebruikt werden werd er gezegd dat ze niet alle kleuren ledjes even goed kunnen zien.
+
+Bij het testen van de leds werd er door een persoon aangehaald op welke manier de leds gebruikt zullen worden in de gitaar. 
+"Worden de leds enkel ter ondersteuning (dus dat er aangeduid wordt waar je je vinger moet zetten) gebruikt of ook om feedback mee te geven tijdens het spelen?"
+Methode 1: Elke vinger wordt toegewezen aan een bepaalde kleur. Als de led die kleur brandt, moet de vinger op die plaats worden gezet.
+Methode 2: Elke led waar een vinger op gezet moet worden, brandt een bepaalde kleur (bijvoorbeeld blauw). Dan wordt er gespeeld. Na het spelen branden de leds groen als de vinger op de led stond en rood als er geen vinger op de led stond. Op deze manier wordt er directe feedback gegeven op een visuele manier.
 
 ### 2. Add-on
 <div align="center">
@@ -107,13 +112,6 @@ Om de zichtbaarheid te verhogen hebben we ook gekeken naar hoe we de nek van de 
 ### 2. Positie van de lichtjes
 Met dit prototype was het belangrijk om te onderzoeken hoe de positie van de leds de vingerplaatsing van de gebruiker beïnvloedt. Voor een zuivere klank zonder rammelende snaren (fret buzz) moet je tijdens het gitaarspelen je vinger zo dicht mogelijk tegen het onderste fretdraadje plaatsen, zonder erop te drukken. We wilden daarom testen welke positie in het vakje het meest intuïtief werkt en de juiste speeltechniek stimuleert. Onderaan (net voor het fretdraadjedraadje): De speler plaatst zijn vinger direct op de juiste plek, maar dekt het lampje wel af zodra de snaar wordt ingedrukt. In het midden: Dit sluit aan bij traditionele positiestippen en biedt een goed compromis tussen zichtbaarheid en oriëntatie, al kan het beginners verleiden hun vinger te ver van het fretdraadje te zetten. Bovenaan (net na het vorige fretdraadje): Het lampje blijft tijdens het spelen maximaal zichtbaar, maar het risico bestaat dat de speler zijn vinger onbewust te hoog in het vakje plaatst, wat een slechtere klank oplevert.
 
-### 3. LED-systemen
-Bij het testen van de leds in wave 1 werd er door een persoon aangehaald op welke manier de leds gebruikt zullen worden in de gitaar. 
-"Worden de leds enkel ter ondersteuning (dus dat er aangeduid wordt waar je je vinger moet zetten) gebruikt of ook om feedback mee te geven tijdens het spelen?"
-
-Methode 1: Elke vinger wordt toegewezen aan een bepaalde kleur. Als de led die kleur brandt, moet de vinger op die plaats worden gezet.
-
-Methode 2: Elke led waar een vinger op gezet moet worden, brandt een bepaalde kleur (bijvoorbeeld blauw). Dan wordt er gespeeld. Na het spelen branden de leds groen als de vinger op de led stond en rood als er geen vinger op de led stond. Op deze manier wordt er directe feedback gegeven op een visuele manier.
 
 # CONCLUSIE
 
