@@ -8,6 +8,8 @@ Bij **Wave 1** zijn we op zoek gegaan naar de beste manier om feedback en onders
 
 Bij **Wave 2** zijn we verdergegaan met de meest veelbelovende methode uit Wave 1. Hierop hebben we verschillende iteraties gemaakt om te onderzoeken welke methode het beste werkt. Hierbij staar de onderzoeksvraag: "Op welke manier kunnen de ledjes worden geplaatst in of aan de gitaar, dat het zicht voor de speler duidelijk is?" centraal.
 
+Bij **Wave 3** werden interfaces van de app getest. Er zijn een paar verschillende versies met Figma gemaakt, en door gebruikers getest. 
+
 ## ONDERZOEKSMETHODE
 
 Zowel bij Wave 1 als bij Wave 2 hebben we gebruikerstesten uitgevoerd binnen onze doelgroep.
@@ -32,9 +34,8 @@ Tijdens Wave 1 hebben we verschillende ideeën bedacht om feedback en ondersteun
 <div align="center">
   <img src="../img/Test WAVE 1_leds.jpeg" height="200">
   <img src="../img/Test WAVE 1_leds2.jpeg" height="200">
-  <img src="../img/Test WAVE 1_leds3.jpeg" height="200">
 </div>
-Het belangrijkste om te testen met deze prototypes was de zichtbaarhied. 
+Het belangrijkste om te testen met deze prototypes was de zichtbaarheid. 
 Tijdens de testen werd er aangegeven dat de ledjes duidelijk te zien zijn als je de gitaar schuin houdt. De testen werden gedaan met personen die weinig tot geen gitaar ervaring hebben. Hierdoor konden we de mening krijgen van de personen die ook dit product zullen gebruiken. Hoewel het goed is dat ze de ledjes kunnen zien, hangt het af van hoe de gitaar wordt vastgehouden. Een beginner gitaar gaat de gitaar schuiner vasthouden zodat er beter zicht is over de nek, aangezien je op dat moment nog niet zo goed "op gevoel" kunt spelen.
 
 Hierbij is ook de felheid van de ledjes belangrijk. Wanneer het te felle ledjes waren werd er gezegd dat ze hoofdpijn zouden krijgen moesten ze hier lang naar moeten kijken. Maar wanneer er dan minder felle ledjes gebruikt werden werd er gezegd dat ze niet alle kleuren ledjes even goed kunnen zien.
@@ -44,8 +45,8 @@ Hierbij is ook de felheid van de ledjes belangrijk. Wanneer het te felle ledjes 
   <img src="../img/add-on zijkant.jpg" height="200">
   <img src="../img/Aad-on bovenkant.jpg" height="200">
 </div>
-Tijdens het prototypen van de add-on merkten we al snel dat het niet ging werken. De addd-on mag niet hoger komen dan de fret, wat betekend dat het enorm dun zou moeten zijn. Als het dikker is dan de fret dan zou de klank niet meer kloppen. Hierdoor zou het niet lukken om er ledjes en andere elektronica. De hoogte van de fret is tussen de 0.9 en 1.4 mimimeter, de gemiddelde hoogt van een ledstrip zonder beschermlaag erop is 1.5 mimimeter. Dit zou dus niet werken aangezien de ledjes boven de fret uitkomen.
-Hier werd er wel vermeld door de respondenten dat ze het fijn vinden dat ze geen nieuwe gitaar zouden moeten aankopen. 
+Tijdens het prototypen van de add-on merkten we al snel dat het niet ging werken. De add-on mag niet hoger komen dan de fret, wat betekend dat het enorm dun zou moeten zijn. Als het dikker is dan de fret dan zou de klank niet meer kloppen. Hierdoor zou het niet lukken om er ledjes en andere elektronica. De hoogte van de fret is tussen de 0.9 en 1.4 mimimeter, de gemiddelde hoogte van een ledstrip zonder beschermlaag erop is 1.5 mimimeter. Dit zou dus niet werken aangezien de ledjes boven de fret uitkomen.
+Deze oplossing werd dus niet uitgebreid getest, maar wel vermeld door de respondenten dat ze het fijn vinden dat ze geen nieuwe gitaar zouden moeten aankopen. 
 
 ### 3. Handschoenen
 <div align="center">
@@ -62,19 +63,20 @@ Ook kan het idee van een handschoen aangepast worden naargelang ons project. Er 
   <img src="../img/Manus gloves gebruiker.jpg" height="200">
   <img src="../img/Manus gloves data.png" height="200">
 </div>
-Dit zijn we gaan testen bij de gebruikers. Het bleek niet ideaal om vinger-positie op deze manier vast te leggen tijdens het spelen van gitaar. Doordat de sensoren op de zijkant van de vingertoppen (ongeveer op de nagel) zitten wordt het lastig om gitaar te spelen. Hierdoor wordt makkelijk **een foute snaar aangeraakt** wat niet gewenst is. Doordat de sensor op de vingertoppen zit wordt ook **het zicht belemmerd**. Hierdoor zie je minder of je je vinger op de juiste plaats positioneerd.
-Het gevoel van een handschoen aanhebben was ook niet aangenaam vonden vele. De directe verbinding tussen de vingers en snaren wordt wegenomen. Een paar zagen dit als een nadeel; de stof **voelt niet fijn aan** om mee te spelen. Daarnaast zal de stof ook zeer snel ervan **slijten**. Het is onhandig om met veel sensoren op je hand te moeten gitaar spelen. Niet enkel door het **extra gewicht**, maar ook omdat je niet tussendoor je bladmuziek (of iets in de app of dergelijke) makkelijk kan veranderen. Je kunt **moeilijker iets tussendoor doen** tijdens het gitaar spelen waar je 2 handen voor nodig hebt. Het idee van een handschoen aan te hoeven doen, lijkt vervelend als je snel even gitaar wilt spelen. 
-Ook is het vervelend dat de **batterijduur relatief kort** is. Je kan nammelijk maar 30 minuten spelen zonder dat de handschoenen opgeladen moeten worden. Wat wel kan is verder spelen terwijl dat de handschoenen aan het opladen zijn maar dat is ook onhandig aangezien er dan kabel in de weg zit waardoor je minder bewegingsvrijheid hebt. 
+Dit zijn we gaan testen bij de gebruikers. Het bleek niet ideaal om vinger-positie op deze manier vast te leggen tijdens het spelen van gitaar. Doordat de sensoren op de zijkant van de vingertoppen (ongeveer op de nagel) zitten wordt het lastig om gitaar te spelen. Hierdoor wordt makkelijk een foute snaar aangeraakt wat niet gewenst is. Doordat de sensor op de vingertoppen zit wordt ook het zicht belemmerd. Hierdoor zie je minder of je je vinger op de juiste plaats positioneerd.
+Het gevoel van een handschoen aanhebben was ook niet aangenaam vonden vele. De directe verbinding tussen de vingers en snaren wordt wegenomen. Een paar zagen dit als een nadeel; de stof voelt niet fijn aan om mee te spelen. Daarnaast zal de stof ook zeer snel ervan slijten. Het is onhandig om met veel sensoren op je hand te moeten gitaar spelen. Niet enkel door het extra gewicht, maar ook omdat je niet tussendoor je bladmuziek (of iets in de app of dergelijke) makkelijk kan veranderen. Je kunt moeilijker iets tussendoor doen tijdens het gitaar spelen waar je 2 handen voor nodig hebt. Het idee van een handschoen aan te hoeven doen, lijkt vervelend als je snel even gitaar wilt spelen. 
+Ook is het vervelend dat de batterijduur relatief kort is. Je kan nammelijk maar 30 minuten spelen zonder dat de handschoenen opgeladen moeten worden. Wat wel kan is verder spelen terwijl dat de handschoenen aan het opladen zijn maar dat is ook onhandig aangezien er dan kabel in de weg zit waardoor je minder bewegingsvrijheid hebt. 
 
 # CONCLUSIE
-Uit wave 1 hebben we besloten om verder te gaan op de ledjes in de gitaar. Hoewel de add-on een groot voordeel biedt is het niet mogelijk door het gebrek aan ruimte. De ledjes leken voor ons de beste manier om tijdens het spelen te laten aantonen waar de vingers geplaatst moeten worden. In de verdere fases gaan we dan verder onderzoek doen naar hoe we feedback kunnen genereeren tijdens het spelen van de gitaar om te weten of je wel effectief de juiste noten speelt, of waar verbetering nodig is.
+Uit wave 1 hebben we besloten om verder te gaan op de ledjes in de gitaar. Hoewel de add-on een groot voordeel biedt is het niet mogelijk door het gebrek aan ruimte. De Manus-Gloves kunnen ook een goede oplossing bieden als er wat aanpassingen aan gemaakt worden, maar ook dan zullen niet alle problemen opgelost zijn. De ledjes leken voor ons de beste manier om ondersteuning te bieden tijdens het spelen. 
+
 ---
 
 # WAVE 2
 
 ## IDEEGENERATIE
 
-Bij deze wave zin we vooral opzoek gegaan naar de beste manier om de ledjes te integreeren in de gitaar en zijn we al opzoek gegaan naar mogelijke manieren om feedback te genereren. 
+Bij deze wave zijn we vooral opzoek gegaan naar de beste manier om de ledjes te integreeren in de gitaar. 
 <div align="center">
   <img src="../img/schets fret schuin.jpg" height="200">
   <img src="../img/schets ledjes bovenaan.jpg" height="200">
@@ -98,19 +100,24 @@ Een ledstrip biedt daarom een veel praktischer alternatief. Omdat de leds al ond
   <img src="../img/uitholling zachte ledjes bovenkant.jpg" height="200">
   <img src="..//img/uitholling zachte ledjes zijkant.jpg" height="200">
 </div>
-Om de zichtbaar heid te verhogen hebben we ook gekeken naar hoe we de nek van de gitaar kunnen aanpassen om de zichtbaarheid van de ledjes te verbeteren. Hiervoor hebben we een afschuining gemaakt hierdoor kan je elk ledje op een duidelijke manier zien. 
+Om de zichtbaarheid te verhogen hebben we ook gekeken naar hoe we de nek van de gitaar kunnen aanpassen om de zichtbaarheid van de ledjes te verbeteren. Hiervoor hebben we een afschuining gemaakt hierdoor kan je elk ledje op een duidelijke manier zien. 
 
 
 ### 2. Positie van de lichtjes
 Met dit prototype was het belangrijk om te onderzoeken hoe de positie van de leds de vingerplaatsing van de gebruiker beïnvloedt. Voor een zuivere klank zonder rammelende snaren (fret buzz) moet je tijdens het gitaarspelen je vinger zo dicht mogelijk tegen het onderste fretdraadje plaatsen, zonder erop te drukken. We wilden daarom testen welke positie in het vakje het meest intuïtief werkt en de juiste speeltechniek stimuleert. Onderaan (net voor het fretdraadjedraadje): De speler plaatst zijn vinger direct op de juiste plek, maar dekt het lampje wel af zodra de snaar wordt ingedrukt. In het midden: Dit sluit aan bij traditionele positiestippen en biedt een goed compromis tussen zichtbaarheid en oriëntatie, al kan het beginners verleiden hun vinger te ver van het fretdraadje te zetten. Bovenaan (net na het vorige fretdraadje): Het lampje blijft tijdens het spelen maximaal zichtbaar, maar het risico bestaat dat de speler zijn vinger onbewust te hoog in het vakje plaatst, wat een slechtere klank oplevert.
 
-### 3. Druksensoren
-Om al eens te kijken naar mogelijke opties om feedback te genereren, hebben we al eens gekeken naar druksensoren. Bla bla bla over de druksensoren.
-Hiermee kunnen we weten wanneer er een snaar wordt ingedrukt en kunnen bijvoorbeeld tijdens het spelen van een liedje de volgende ledjes opgelicht worden. Hierdoor kan er ook geweten worden of er genoeg druk op de snaren wordt uitgeoefend.
----
+### 3. LED-systemen
+Bij het testen van de leds in wave 1 werd er door een persoon aangehaald op welke manier de leds gebruikt zullen worden in de gitaar. 
+"Worden de leds enkel ter ondersteuning (dus dat er aangeduid wordt waar je je vinger moet zetten) gebruikt of ook om feedback mee te geven tijdens het spelen?"
+
+Methode 1: Elke vinger wordt toegewezen aan een bepaalde kleur. Als de led die kleur brandt, moet de vinger op die plaats worden gezet.
+
+Methode 2: Elke led waar een vinger op gezet moet worden, brandt een bepaalde kleur (bijvoorbeeld blauw). Dan wordt er gespeeld. Na het spelen branden de leds groen als de vinger op de led stond en rood als er geen vinger op de led stond. Op deze manier wordt er directe feedback gegeven op een visuele manier.
 
 # CONCLUSIE
-Uit wave 1 hebben we besloten om verder te gaan op het eerste 
+
+
+---
 
 # WAVE 3
 
@@ -122,7 +129,7 @@ Uit wave 1 hebben we besloten om verder te gaan op het eerste
   <img src="../img/papier app p4.jpg" height="200">
   <img src="../img/papier app p5.jpg" height="200">
 </div>
-Voor de interface was het belangrijkste doel om feedback te kunnen genereeren. Hierbij was het belangrijk dat je duidelijk kon n-zien als je een akkoord of lied speelt wanneer je fout bent. 
+Voor de interface was het belangrijkste doel om feedback te kunnen genereeren. Hierbij was het belangrijk dat je duidelijk kunt zien of je een fout akkoord aan het spelen bent of niet. 
 
 ## EERSTE INTERFACE
 <div align="center">
@@ -141,7 +148,7 @@ Ook de gebruikte teksten en titels kregen kritiek. De motiverende quotes werden 
 Daarnaast kwamen er vragen naar boven over de manier waarop de app het niveau van een gebruiker bepaalt. Het is belangrijk dat de interface zich aanpast aan verschillende ervaringsniveaus, zodat zowel beginners als gevorderde gitaristen de app op een relevante manier kunnen gebruiken.
 Ook de werking van de verschillende interacties was onvoldoende duidelijk. Gebruikers konden niet alle mogelijke interacties goed doorlopen en hadden vragen over de gevolgen van hun acties. Zo was het bijvoorbeeld niet duidelijk welke feedback ze krijgen wanneer ze een nummer fout spelen en wat er gebeurt wanneer ze het juist spelen.
 
-Op basis van de feedback uit de gebruikerstesten kwamen verschillende verbeterpunten naar voren:
+Op basis van de feedback uit de gebruikerstesten kwamen verschillende verbeterpunten naar boven:
 
 - **Personalisatie op basis van niveau:** De interface moet zich aanpassen aan het niveau en de voorkennis van de gebruiker. Er moet bijvoorbeeld een onderscheid zijn tussen gebruikers die al noten en akkoorden kennen en gebruikers die hier nog mee moeten leren werken.
 - **Meer focus op feedback:** De app moet gerichte feedback geven tijdens en na het spelen van een nummer. Gebruikers moeten duidelijk begrijpen wat goed gaat en waar ze nog aan moeten werken.
