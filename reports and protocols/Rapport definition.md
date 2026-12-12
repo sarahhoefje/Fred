@@ -48,7 +48,7 @@ Hierbij is ook de felheid van de ledjes belangrijk. Wanneer het te felle ledjes 
 Tijdens het prototypen van de add-on merkten we al snel dat het niet ging werken. De add-on mag niet hoger komen dan de fret, wat betekend dat het enorm dun zou moeten zijn. Als het dikker is dan de fret dan zou de klank niet meer kloppen. Hierdoor zou het niet lukken om er ledjes en andere elektronica. De hoogte van de fret is tussen de 0.9 en 1.4 mimimeter, de gemiddelde hoogte van een ledstrip zonder beschermlaag erop is 1.5 mimimeter. Dit zou dus niet werken aangezien de ledjes boven de fret uitkomen.
 Deze oplossing werd dus niet uitgebreid getest, maar wel vermeld door de respondenten dat ze het fijn vinden dat ze geen nieuwe gitaar zouden moeten aankopen. 
 
-### 3. Handschoenen
+### 3. Manus Gloves
 <div align="center">
   <img src="../img/Eerste test manus gloves.jpg" height="200">
   <img src="../img/Test manus gloves.jpg" height="200">
@@ -60,6 +60,7 @@ Tijdens het uittesten van de handschoenen werd al snel duidelijk dat het ideaal 
 Ook kan het idee van een handschoen aangepast worden naargelang ons project. Er zou dus bijvoorbeeld een druksensor aan de vingertop verwerkt kunnen worden om de drukkracht op de snaren te meten en om na te gaan of een foute snaar wordt aangeraakt tijdens het spelen.
 
 <div align="center">
+  <img src="../img/Test_Manus-Gloves.jpeg" height="200">
   <img src="../img/Manus gloves gebruiker.jpg" height="200">
   <img src="../img/Manus gloves data.png" height="200">
 </div>
