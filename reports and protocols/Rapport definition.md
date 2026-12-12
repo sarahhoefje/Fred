@@ -30,9 +30,9 @@ Tijdens Wave 1 hebben we verschillende ideeën bedacht om feedback en ondersteun
 
 ### 1. LED-lichtjes
 <div align="center">
-  <img src="../img/Test WAVE1_leds.jpg" height="200">
-  <img src="../img/Test WAVE1_leds2.jpg" height="200">
-  <img src="../img/Tes WAVE1_leds3.jpg" height="200">
+  <img src="../img/Test WAVE1_leds.jpeg" height="200">
+  <img src="../img/Test WAVE1_leds2.jpeg" height="200">
+  <img src="../img/Tes WAVE1_leds3.jpeg" height="200">
 </div>
 Het belangrijkste om te testen met deze prototypes was de zichtbaarhied. 
 Tijdens de testen werd er aangegeven dat de ledjes duidelijk te zien zijn als je de gitaar schuin houdt. De testen werden gedaan met personen die weinig tot geen gitaar ervaring hebben. Hierdoor konden we de mening krijgen van de personen die ook dit product zullen gebruiken. Hoewel het goed is dat ze de ledjes kunnen zien, hangt het af van hoe de gitaar wordt vastgehouden. Een beginner gitaar gaat de gitaar schuiner vasthouden zodat er beter zicht is over de nek, aangezien je op dat moment nog niet zo goed "op gevoel" kunt spelen.
