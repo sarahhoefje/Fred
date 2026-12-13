@@ -13,7 +13,7 @@ Bij **Wave 3** werden interfaces van de app getest. Er zijn een paar verschillen
 
 Zowel bij Wave 1, Wave 2 als bij Wave 3 hebben we gebruikerstesten uitgevoerd binnen onze doelgroep. 
 
-Meer informatie over de uitgevoerde testen is hier terug te vinden: [Intervieuwprotocol wave 1](Intervieuw_protocol_wave_1.md) [Intervieuwprotocol wave 2](Intervieuw_protocol_wave_2.md)
+Meer informatie over de uitgevoerde testen is hier terug te vinden: [Intervieuwprotocol wave 1](Intervieuw_protocol_wave_1.md) [Intervieuwprotocol wave 2](Intervieuw_protocol_wave_2.md) [Intervieuwprotocol wave 3](Intervieuw_protocol_wave_3.md)
 
 ---
 
@@ -169,5 +169,16 @@ De nieuwe interface moet daarom een meer volwassen en aantrekkelijke uitstraling
 
 ## TWEEDE INTERFACE
 
+### Drie interactieve gitaarinterfaces
+
+Bij het ontwerpen van deze interfaces ligt de nadruk voornamelijk op het feedbackaspect. Daarnaast bevat elke interface een basisintroductie tot het gitaarspelen. Zo leert de gebruiker hoe hij of zij de gitaar correct moet vasthouden, hoe gitaartabs gelezen worden, hoe verschillende akkoorden gespeeld kunnen worden,...
+
+Er werden drie verschillende interactieve interfaces ontwikkeld, die elk een andere focus hebben.
+
+De eerste interface richt zich op feedback en houdt geen rekening met het sociale aspect van gitaarspelen. Hierdoor kan de gebruiker zich volledig concentreren op het eigen leerproces. De interface legt dan ook sterk de nadruk op het oefenen van akkoorden en het uitvoeren van verschillende oefeningen.
+
+Bij de tweede interface ligt de nadruk meer op het sociale aspect van gitaarspelen. Gebruikers kunnen vrienden toevoegen, deelnemen aan gezamenlijke oefensessies om zo bovenaan te komen op het leaderboard. Hoewel feedback tijdens het spelen nog steeds een belangrijke rol speelt, wordt er binnen deze interface ook sterk ingezet op sociale interactie en samen leren.
+
+De derde interface vormt een combinatie van de eerste twee interfaces. Hierbij wordt zowel aandacht besteed aan het individuele leerproces en de feedback tijdens het oefenen als aan het sociale aspect van gitaarspelen. Op die manier worden de voordelen van zelfstandig leren gecombineerd met de mogelijkheden van sociaal en interactief oefenen.
 
 ## CONCLUSIE
