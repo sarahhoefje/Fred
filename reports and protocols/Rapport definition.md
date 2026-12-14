@@ -208,9 +208,11 @@ De derde interface vormt een combinatie van de eerste twee interfaces. Hierbij w
 interface 1: 
 goede uitleg en visuals
 goed dat je kan zien welke akkoorden je nodig hebt bij de liedjes
+tabs van de liedjes staan duidelijk
 
 saai en veel tekst
 bij progressie geen mooie grzfiek of vooruitgangvisualisatie 
+geen optie om vrienden toe te voegen
 
 
 interface 2:
@@ -218,11 +220,14 @@ veel visuals, snel info opnemen
 duidelijk en kort overzicht van vooruitgang op homepage
 oefeningen zijn interactiever -> minder schoolgevoel
 progressie tab is overzichtelijker
+streaks, met ander mensen oefenen tof -> zorgen dat je gaat blijven oefenen en de app niet zo snel vergeten
+trekt meer de aandracht
+zeer uigebreide feedback
 
 "aanbevolen oefeningen" en "recente prestaties" overbodig, -> teveel op homepage, opdringerig gevoel
 akkoorden staan niet apart 
 bij liedjes zie je niet opvoorhand welke akkoorden je nodig hebt en dus of je het al zou aankunnen of niet
-
+geen apart tablad met akkoorden, alles staat een beetje onoverzichtelijk bij liedjes
 
 
 interface 3:
@@ -232,6 +237,12 @@ liedjes goed overzicht over wat je al nodig hebt om het te kunnen spelen
 geen aangenaam gevoel door de stijlkeuzes
 jouw progressie staat helamaal onderaan op de homepage waardoor je niet meteen je vooruitgang kan zien
 
+
+tips in het algemeen:
+werken met de theorie van een fretboard -> makkelijker vo iem die al noten kan
+werken met metronoom
+icoontjes gebruien -> vooral visueler maken
+werken met beelden ipv lezen of met voorlezen
 
 
 ## CONCLUSIE
