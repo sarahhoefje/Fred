@@ -205,4 +205,33 @@ Bij de tweede interface ligt de nadruk meer op het sociale aspect van gitaarspel
 
 De derde interface vormt een combinatie van de eerste twee interfaces. Hierbij wordt zowel aandacht besteed aan het individuele leerproces en de feedback tijdens het oefenen als aan het sociale aspect van gitaarspelen. Op die manier worden de voordelen van zelfstandig leren gecombineerd met de mogelijkheden van sociaal en interactief oefenen.
 
+interface 1: 
+goede uitleg en visuals
+goed dat je kan zien welke akkoorden je nodig hebt bij de liedjes
+
+saai en veel tekst
+bij progressie geen mooie grzfiek of vooruitgangvisualisatie 
+
+
+interface 2:
+veel visuals, snel info opnemen
+duidelijk en kort overzicht van vooruitgang op homepage
+oefeningen zijn interactiever -> minder schoolgevoel
+progressie tab is overzichtelijker
+
+"aanbevolen oefeningen" en "recente prestaties" overbodig, -> teveel op homepage, opdringerig gevoel
+akkoorden staan niet apart 
+bij liedjes zie je niet opvoorhand welke akkoorden je nodig hebt en dus of je het al zou aankunnen of niet
+
+
+
+interface 3:
+mooi overzicht van de akkoorden
+liedjes goed overzicht over wat je al nodig hebt om het te kunnen spelen
+
+geen aangenaam gevoel door de stijlkeuzes
+jouw progressie staat helamaal onderaan op de homepage waardoor je niet meteen je vooruitgang kan zien
+
+
+
 ## CONCLUSIE
