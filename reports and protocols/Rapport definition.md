@@ -171,6 +171,30 @@ De nieuwe interface moet daarom een meer volwassen en aantrekkelijke uitstraling
 
 ### Drie interactieve gitaarinterfaces
 
+https://github.com/user-attachments/assets/a4722604-031d-45ad-91a1-5ebef1a63245
+
+
+
+https://github.com/user-attachments/assets/9aa32a0b-b53a-4be7-a3ee-bef86e55e498
+
+
+
+https://github.com/user-attachments/assets/49d12b1d-fdb0-4636-b578-7fc2d772c591
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 Bij het ontwerpen van deze interfaces ligt de nadruk voornamelijk op het feedbackaspect. Daarnaast bevat elke interface een basisintroductie tot het gitaarspelen. Zo leert de gebruiker hoe hij of zij de gitaar correct moet vasthouden, hoe gitaartabs gelezen worden, hoe verschillende akkoorden gespeeld kunnen worden,...
 
 Er werden drie verschillende interactieve interfaces ontwikkeld, die elk een andere focus hebben.
