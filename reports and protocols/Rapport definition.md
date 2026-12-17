@@ -107,6 +107,7 @@ Met een Digitale LED printplaat kunnen alle 8 leds afzonderlijk qua kleur en hel
 
 
 ### 2. Positie van de lichtjes
+
 Met dit prototype was het belangrijk om te onderzoeken hoe de positie van de leds de vingerplaatsing van de gebruiker beïnvloedt. Voor een zuivere klank zonder rammelende snaren (fret buzz) moet je tijdens het gitaarspelen je vinger zo dicht mogelijk tegen het onderste fretdraadje plaatsen, zonder erop te drukken. We wilden daarom testen welke positie in het vakje het meest intuïtief werkt en de juiste speeltechniek stimuleert. 
 Onderaan (net voor het fretdraadje): De speler plaatst zijn vinger direct op de juiste plek, maar dekt het lampje wel af zodra de snaar wordt ingedrukt. 
 In het midden: Dit sluit aan bij traditionele positiestippen en biedt een goed compromis tussen zichtbaarheid en oriëntatie, al kan het beginners verleiden hun vinger te ver van het fretdraadje te zetten. 
