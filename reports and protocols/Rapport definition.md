@@ -172,6 +172,30 @@ De nieuwe interface moet daarom een meer volwassen en aantrekkelijke uitstraling
 
 ### Drie interactieve gitaarinterfaces
 
+https://github.com/user-attachments/assets/a4722604-031d-45ad-91a1-5ebef1a63245
+
+
+
+https://github.com/user-attachments/assets/9aa32a0b-b53a-4be7-a3ee-bef86e55e498
+
+
+
+https://github.com/user-attachments/assets/49d12b1d-fdb0-4636-b578-7fc2d772c591
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 Bij het ontwerpen van deze interfaces ligt de nadruk voornamelijk op het feedbackaspect. Daarnaast bevat elke interface een basisintroductie tot het gitaarspelen. Zo leert de gebruiker hoe hij of zij de gitaar correct moet vasthouden, hoe gitaartabs gelezen worden, hoe verschillende akkoorden gespeeld kunnen worden,...
 
 Er werden drie verschillende interactieve interfaces ontwikkeld, die elk een andere focus hebben.
@@ -181,5 +205,45 @@ De eerste interface richt zich op feedback en houdt geen rekening met het social
 Bij de tweede interface ligt de nadruk meer op het sociale aspect van gitaarspelen. Gebruikers kunnen vrienden toevoegen, deelnemen aan gezamenlijke oefensessies om zo bovenaan te komen op het leaderboard. Hoewel feedback tijdens het spelen nog steeds een belangrijke rol speelt, wordt er binnen deze interface ook sterk ingezet op sociale interactie en samen leren.
 
 De derde interface vormt een combinatie van de eerste twee interfaces. Hierbij wordt zowel aandacht besteed aan het individuele leerproces en de feedback tijdens het oefenen als aan het sociale aspect van gitaarspelen. Op die manier worden de voordelen van zelfstandig leren gecombineerd met de mogelijkheden van sociaal en interactief oefenen.
+
+interface 1: 
+goede uitleg en visuals
+goed dat je kan zien welke akkoorden je nodig hebt bij de liedjes
+tabs van de liedjes staan duidelijk
+
+saai en veel tekst
+bij progressie geen mooie grzfiek of vooruitgangvisualisatie 
+geen optie om vrienden toe te voegen
+
+
+interface 2:
+veel visuals, snel info opnemen
+duidelijk en kort overzicht van vooruitgang op homepage
+oefeningen zijn interactiever -> minder schoolgevoel
+progressie tab is overzichtelijker
+streaks, met ander mensen oefenen tof -> zorgen dat je gaat blijven oefenen en de app niet zo snel vergeten
+trekt meer de aandracht
+zeer uigebreide feedback
+
+"aanbevolen oefeningen" en "recente prestaties" overbodig, -> teveel op homepage, opdringerig gevoel
+akkoorden staan niet apart 
+bij liedjes zie je niet opvoorhand welke akkoorden je nodig hebt en dus of je het al zou aankunnen of niet
+geen apart tablad met akkoorden, alles staat een beetje onoverzichtelijk bij liedjes
+
+
+interface 3:
+mooi overzicht van de akkoorden
+liedjes goed overzicht over wat je al nodig hebt om het te kunnen spelen
+
+geen aangenaam gevoel door de stijlkeuzes
+jouw progressie staat helamaal onderaan op de homepage waardoor je niet meteen je vooruitgang kan zien
+
+
+tips in het algemeen:
+werken met de theorie van een fretboard -> makkelijker vo iem die al noten kan
+werken met metronoom
+icoontjes gebruien -> vooral visueler maken
+werken met beelden ipv lezen of met voorlezen
+
 
 ## CONCLUSIE
