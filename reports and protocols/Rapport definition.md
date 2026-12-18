@@ -207,16 +207,23 @@ Bij de tweede interface ligt de nadruk meer op het sociale aspect van gitaarspel
 De derde interface vormt een combinatie van de eerste twee interfaces. Hierbij wordt zowel aandacht besteed aan het individuele leerproces en de feedback tijdens het oefenen als aan het sociale aspect van gitaarspelen. Op die manier worden de voordelen van zelfstandig leren gecombineerd met de mogelijkheden van sociaal en interactief oefenen.
 
 interface 1: 
+goed:
 goede uitleg en visuals
 goed dat je kan zien welke akkoorden je nodig hebt bij de liedjes
 tabs van de liedjes staan duidelijk
+goed aanbevolen volgende les, overzicht gekende akkoorden, eventueel aanbevelingen van liedjes
+overzicht van alle akkoorden heel fijn -> niet laten zien alle akkoorden dat je nog niet kent -> kan ervoor zorgen dat je alle akkoorden in een keer wilt spelen -> appart zetten
 
+
+kan beter:
 saai en veel tekst
 bij progressie geen mooie grzfiek of vooruitgangvisualisatie 
 geen optie om vrienden toe te voegen
+jouw leertraject overbodig
 
 
 interface 2:
+goed:
 veel visuals, snel info opnemen
 duidelijk en kort overzicht van vooruitgang op homepage
 oefeningen zijn interactiever -> minder schoolgevoel
@@ -225,25 +232,57 @@ streaks, met ander mensen oefenen tof -> zorgen dat je gaat blijven oefenen en d
 trekt meer de aandracht
 zeer uigebreide feedback
 
+
+kan beter:
 "aanbevolen oefeningen" en "recente prestaties" overbodig, -> teveel op homepage, opdringerig gevoel
 akkoorden staan niet apart 
 bij liedjes zie je niet opvoorhand welke akkoorden je nodig hebt en dus of je het al zou aankunnen of niet
 geen apart tablad met akkoorden, alles staat een beetje onoverzichtelijk bij liedjes
+niet duidelijk wat een reeks/streak is
+onhandig wanneer je een akkoord snaar per snaar wil spelen je telkens op volgende moet klikken en dan terug de greep aannemen -> beter niet snaar voor snaar
+vriendin kunnen zien hoeveel je al geoefend hebt -> niet altijd gewenst
 
 
 interface 3:
+goed:
 mooi overzicht van de akkoorden
 liedjes goed overzicht over wat je al nodig hebt om het te kunnen spelen
+fijn dat je kan keizen wat je vrienden van je kunnen zien
 
+
+kan beter:
 geen aangenaam gevoel door de stijlkeuzes
 jouw progressie staat helamaal onderaan op de homepage waardoor je niet meteen je vooruitgang kan zien
+akkoorden worden op tellen gespeeld niet op maten (geen idee waarom dat belangrijk is??) 
+<img width="171" height="171" alt="image" src="https://github.com/user-attachments/assets/4081bd02-d90c-4ee5-90b0-075c0564251a" />
+niet duidelijk wanneer ze verwachten wanneer je iets speelt wordt pas duidelijk wanneer je op start drukt
 
 
 tips in het algemeen:
+<img width="171" height="171" alt="image" src="https://github.com/user-attachments/assets/4063fa26-fc9a-4020-942f-38710fc2e2e7" />
+
+goede weergave van akkoorden
+om akkoord te spelen eerst een aantal keer op maat leren spelen 
 werken met de theorie van een fretboard -> makkelijker vo iem die al noten kan
 werken met metronoom
 icoontjes gebruien -> vooral visueler maken
 werken met beelden ipv lezen of met voorlezen
+werken in levels?
+welkom terug 'naam' is te luid en opdringerig
+bij akkoord wissel oef een mogelijkheid om het zonder akkoorddiagrammen te doen -> "waarom zou je oefenen op wissels als je niet eens de akkoorden kent" ook eerst het ene akkoord een paar keer op de maat spelen dan het andere en dan de wissel
+tempo aanpassen heel fijn
+bij liedjes een appart iets voor favoriete liedjes
+bij liedjes eerst de akkoorden oefenen (met akkoorddiagrammen) en dan langzaamaan alles na elkaar 
+feedback achteraf tonen 
+niet teveel tekst bij de feedback
+doelen delen met vrienden?
+persoonlijk doel instellen goed
+niet teveel scores
+tijdlijn van niveau
+beginnen met vragen naar welk niveau de gebruiker is -> beetje link duolingo als je een nieuwe taal leert
+favoriete genres instellen
+werken met lessen?
 
+belangrijkste om naar te kijken in volgende waves: hoe feedback genereeren
 
 ## CONCLUSIE
