@@ -241,6 +241,7 @@ geen apart tablad met akkoorden, alles staat een beetje onoverzichtelijk bij lie
 niet duidelijk wat een reeks/streak is
 onhandig wanneer je een akkoord snaar per snaar wil spelen je telkens op volgende moet klikken en dan terug de greep aannemen -> beter niet snaar voor snaar
 vriendin kunnen zien hoeveel je al geoefend hebt -> niet altijd gewenst
+ziet geen nut in van vrienden en streaks -> maak het een optionele functie waar de gebruiker voor kan kiezen
 
 
 interface 3:
