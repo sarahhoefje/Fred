@@ -31,11 +31,10 @@ Onderzoek gebeurde door onderzoek naar de gebruiker, door interviews af te nemen
 | | | 
 | :--- | :--- | 
 | **Vraag** | **Resultaat** | 
-| Waarom geen instrument leren? | Jongeren vinden dat ze te weinig tijd hebben om een instrument te leren spelen, door het drukke studentenleven en school. Ook hebben velen het gevoel dat ze niet de motivatie ervoor hebben en snel zullen opgeven of de voorkeur aan andere activiteiten geven.  
-Lessen volgen of bladmuziek te leren lijkt te veel gedoe en neemt te veel tijd in beslag. Ze voelen zich verplicht om naar de lessen te gaan, het “verplichtende gevoel” maakt het minder leuk. Daarnaast vinden een aantal het ook te duur om een instrument te kopen of om lessen te volgen, omdat ze niet genoeg de tijd kunnen nemen om thuis verder te oefenen. |  
+| Waarom geen instrument leren? | Jongeren vinden dat ze te weinig tijd hebben om een instrument te leren spelen, door het drukke studentenleven en school. Ook hebben velen het gevoel dat ze niet de motivatie ervoor hebben en snel zullen opgeven of de voorkeur aan andere activiteiten geven.Lessen volgen of bladmuziek te leren lijkt te veel gedoe en neemt te veel tijd in beslag. Ze voelen zich verplicht om naar de lessen te gaan, het “verplichtende gevoel” maakt het minder leuk. Daarnaast vinden een aantal het ook te duur om een instrument te kopen of om lessen te volgen, omdat ze niet genoeg de tijd kunnen nemen om thuis verder te oefenen. |  
 | Gewenst instrument | Gitaar/basgitaar > piano > drums > andere  |
 | Fysiek of app | De overduidelijke meerderheid verkiest een fysiek instrument boven (enkel) een app, omdat het toch echter aanvoelt bij een echt instrument. De klank van een instrument klinkt sowieso altijd beter dan het geluid van een gsm. De werking van het instrument en het fysieke aanraken (fijne motoriek) vinden ze ook een leuk en belangrijk aspect van een instrument leren. |
-| Gamificatie | Werd door velen als goede oplossing voor lage motivatie gezien. De geïnterviewden waren hierbij enkel jongeren, dus deze resultaten moeten bij een bredere doelgroep worden herbekeken. |
+| Gamificatie | Werd door velen als goede oplossing voor lage motivatie gezien. De geïnterviewden waren hierbij enkel jongeren, dus deze resultaten moeten bij een bredere doelgroep worden herbekeken. |<br>
 *Voor meer informatie, zie ook:* <br>
 
 **Benchmarking** <br>
@@ -45,7 +44,7 @@ Lessen volgen of bladmuziek te leren lijkt te veel gedoe en neemt te veel tijd i
 | Akkoorden/noten oefenen | Fret Zealot, LiteJam, akkoordpersen | Leds zijn handig voor visuele leerlingen, akkoordtrainers zijn slecht beoordeeld en eigenlijk ook niet relevant voor de onderzoeksvraag omdat ze de moeilijkheid aan gitaarspelen wegnemen, wat niet de bedoeling is van dit project. |
 | Feedback tijdens oefenen | MIDI-gitaren (Jammy, Rob O'Reilly Expressiv MIDI Pro 2) | Realtime feedback mogelijk |
 | Motivatie | Guitar Hero, Clone Hero, Rocksmith, Chordify, Artie | Eigen nummers kiezen zorgt voor meer motivatie. Aangepaste moeilijkheden en muziek die wacht op de speler zorgen voor goede begeleiding. |
-| Ritme | Metronoom, Metronome Beats, Soundbrenner Pulse | Gehoor/trillingen werken beter dan visuele elementen, want spelers kijken naar hun handen of bladmuziek. |
+| Ritme | Metronoom, Metronome Beats, Soundbrenner Pulse | Gehoor/trillingen werken beter dan visuele elementen, want spelers kijken naar hun handen of bladmuziek. |<br>
 *Voor meer info, zie ook:*<br>
 
 **Interviews – deel 2: gitaristen (n=4)** <br>
@@ -57,7 +56,7 @@ Lessen volgen of bladmuziek te leren lijkt te veel gedoe en neemt te veel tijd i
 | Snaren hard genoeg indrukken, vooral bij ring- en pinkvinger. | 3 |
 | Tempo in te snel bij het leren van een nieuw nummer. | 3 |
 | Ritme aanhouden, niet te vroeg/laat op de maat spelen. | 2 |
-| Onthouden van nieuwe vingerzettingen. | 1 |
+| Onthouden van nieuwe vingerzettingen. | 1 |<br>
 *Voor meer info, zie ook:* <br>
 
 **Feedback:** iedereen wil feedback. Tijdens het spelen en na het spelen. Visuele feedback of trillingen hebben de voorkeur bij de interviews. Belangerijk is dat de feedback mag niet storend zijn. <br>
@@ -74,7 +73,7 @@ Voor mensen die zelfstandig gitaar leren (geen les volgen), volgen tutorials en 
 | **Vingers positioneren is moeilijk** | Vingerpositie visueel aangeven | |
 | **Nood aan feedback** | Feedback tijdens en na het spelen, op een niet storende manier. | |
 | **Fysiek ontwerp boven (enkel) een app** | Fysiek product, aanvulling op een gewone gitaar i.p.v. een volledig nieuw instrument. | |
-| **Mogelijks slecht zicht bij LED-oplossingen** | Leds moeten zichtbaar zijn en blijven wanneer een snaar wordt ingedrukt, vanuit het perspectief van de gebruiker. | |
+| **Mogelijks slecht zicht bij LED-oplossingen** | Leds moeten zichtbaar zijn en blijven wanneer een snaar wordt ingedrukt, vanuit het perspectief van de gebruiker. | |<br>
 *Voor volledige Design Requirements, zie ook:*[design requirements](design_requirements.md).
 
 [← Methodologie](methodologie.md) · [Definition →](definition.md)   
