@@ -18,8 +18,8 @@ Mensen met weinig tijd willen zich toch vorderen in een skill zoals gitaarspelen
 
 
 ## Materiaal & methoden
-Onderzoek gebeurde door onderzoek naar de gebruiker, door interviews af te nemen. Daarnaast werden bestaande oplossingen in kaart gebracht.
-| | |
+Onderzoek gebeurde door onderzoek naar de gebruiker, door interviews af te nemen. Daarnaast werden bestaande oplossingen in kaart gebracht. <br> 
+| | | |
 | :--- | :---: | ---: |
 | **Methode** | **Doel** | **Aanpak** |
 | **User research** | Denkwijze en meningen van doelgroep in kaart brengen. Dieper inzicht in wat gitaristen moeilijk vinden, om belangen om te zetten in eisen. |  Interviews en focusgroep: vragen over moeilijkheden, oefenmethode, hulpmiddelen, digitaal vs. fysiek en soort feedback. |
