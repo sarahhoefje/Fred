@@ -13,7 +13,7 @@ Mensen met weinig tijd willen zich toch vorderen in een skill zoals gitaarspelen
   •	**Moeite tijdens het leerproces:** in kaart brengen waar gitaristen precies tegenaan lopen en wat ze moeilijk vinden bij het gitaarspelen.<br>
   •	**Oefengedrag thuis:** onderzoeken hoe gitaristen zelfstandig een nieuw akkoord of nummer instuderen en herhalen.<br> 
   •	**Huidige hulpmiddelen en oplossingen:** Inventariseren welke tools al worden gebruikt, wat daar goed en slecht aan is, en welke oplossingen gebruikers zelf voorstellen.<br>
-  •	**Voorkeur voor productvorm:** Bepalen of er behoefte is aan een digitale oplossing (app), een losstaand product, of iets dat is ingebouwd in de gitaar. 
+  •	**Voorkeur voor productvorm:** Bepalen of er behoefte is aan een digitale oplossing (app), een losstaand product, of iets dat is ingebouwd in de gitaar.<br> 
   •	**Behoefte aan en vorm van feedback:** Onderzoeken of feedback tijdens of na het spelen (op vingerpositie, akkoorden, noten en ritme) gewenst is, en welk type voorkeur heeft (visueel, trillingen, geluid).
 
 
