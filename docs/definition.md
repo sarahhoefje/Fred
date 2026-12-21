@@ -29,6 +29,8 @@ Om verder te werken met de ledlampjes in de gitaar, werd onderzocht waar ze het 
 Tijdens de evaluatie van de presentatie werd duidelijk dat de interface nog verschillende verbeteringen nodig had. Vooral de onduidelijke structuur en het gebrek aan focus op feedback kwamen naar voren. Gebruikers vonden de startpagina weinig nuttig en misten een duidelijk leerproces. De score- en vooruitgangsregistratie werd wel positief onthaald.Uit de gebruikerstesten bleek dat de drie interfaces elk sterke punten hadden, maar ook nog verschillende verbeteringen nodig hadden. Gebruikers hechtten vooral belang aan duidelijke feedback, overzichtelijke akkoordinformatie, zichtbare vooruitgang en een aantrekkelijke vormgeving. Over het algemeen bleek dat gebruikers vooral belang hechten aan duidelijke feedback, overzichtelijke akkoordinformatie, zichtbare vooruitgang en een aantrekkelijke interface. Daarnaast moeten oefeningen duidelijk uitgelegd worden en moeten sociale functies voldoende vrijheid en privacy bieden.
 
 Op basis van deze bevindingen hebben we besloten om niet met één van de drie interfaces verder te gaan. In plaats daarvan gebruiken we de opgedane inzichten en de positieve elementen uit de verschillende interfaces om een volledig nieuwe en verbeterde interface te ontwikkelen.
+
+Meer informatie kan u hier vinden: [Rapport definition](Rapport_definition.md)
 ## Conclusies & implicaties
 
 Belangrijkste vereisten voor de interface
