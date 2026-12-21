@@ -129,22 +129,22 @@ Om de zichtbaarheid te verhogen hebben we ook gekeken naar hoe we de nek van de 
 
 ## IDEEGENERATIE
 <div align="center">
-  <img src="../img/papier app p1.jpg" height="200">
-  <img src="../img/papier app p2.jpg" height="200">
-  <img src="../img/papier app p3.jpg" height="200">
-  <img src="../img/papier app p4.jpg" height="200">
-  <img src="../img/papier app p5.jpg" height="200">
+  <img src="../img/papier app p1.jpg" height="200" width="300">
+  <img src="../img/papier app p2.jpg" height="200" width="300">
+  <img src="../img/papier app p3.jpg" height="200" width="300">
+  <img src="../img/papier app p4.jpg" height="200" width="300">
+  <img src="../img/papier app p5.jpg" height="200" width="300">
 </div>
 Voor de interface was het belangrijkste doel om feedback te kunnen genereeren. Hierbij was het belangrijk dat je duidelijk kunt zien of je een fout akkoord aan het spelen bent of niet. 
 
 ## EERSTE INTERFACE
 <div align="center">
-  <img src="../img/Interface 1 p1.png" height="200">
-  <img src="../img/Interface 1 p2.png" height="200">
-  <img src="../img/Interface 1 p3.png" height="200">
-  <img src="../img/Interface 1 p4.png" height="200">
-  <img src="../img/Interface 1 p5.png" height="200">
-  <img src="../img/Interface 1 p6.png" height="200">
+  <img src="../img/Interface 1 p1.png" height="200" width="300">
+  <img src="../img/Interface 1 p2.png" height="200" width="300">
+  <img src="../img/Interface 1 p3.png" height="200" width="300">
+  <img src="../img/Interface 1 p4.png" height="200" width="300">
+  <img src="../img/Interface 1 p5.png" height="200" width="300">
+  <img src="../img/Interface 1 p6.png" height="200" width="300">
 </div>
 
 Tijdens de gebruikerstesten werd de eerste versie van de interface over het algemeen niet positief ervaren. Vooral het gebrek aan focus op feedback en de onduidelijke structuur van de interface kwamen sterk naar voren.
@@ -267,9 +267,10 @@ Verbeterpunten:
 - Maak de vooruitgang visueel zichtbaar, bijvoorbeeld met een tijdlijn, grafiek of overzicht van behaalde niveaus.
 - Sociale functies zoals vrienden toevoegen, samen oefenen en streaks kunnen de motivatie verhogen. Maak deze functies echter optioneel, zodat gebruikers zelf kunnen bepalen of ze hun prestaties willen delen.
 
+## CONCLUSIE
+Omdat elke interface nog verschillende werkpunten heeft, hebben we besloten om niet met één van de ontwerpen verder te gaan. In plaats daarvan bouwen we voort op de inzichten en feedback die we tijdens de gebruikerstesten hebben verzameld. Hierbij combineren we de sterke punten van de verschillende interfaces en houden we rekening met de verbeterpunten die naar voren kwamen. Op basis hiervan ontwikkelen we een nieuwe en verbeterde interface die beter aansluit bij de behoeften van de gebruikers en meer aandacht besteedt aan feedback, gebruiksvriendelijkheid en het leerproces.
 
-
-**Hier moet een volgende interface dus aan voldoen:**
+**De nieuwe interface moet daarom aan de volgende vereisten voldoen:**
 - Zorg voor een duidelijke weergave van de akkoorden en voorzie hiervoor een afzonderlijk onderdeel in de interface.
 - Maak meer gebruik van iconen, afbeeldingen en visuele elementen om informatie over te brengen. Beperk lange tekstfragmenten en bied eventueel de mogelijkheid om uitleg te laten voorlezen.
 - Maak de vooruitgang duidelijk zichtbaar op de startpagina, zodat gebruikers onmiddellijk kunnen zien hoeveel ze al geleerd hebben.
@@ -282,6 +283,3 @@ Verbeterpunten:
 - Bouw oefeningen geleidelijk op: laat gebruikers eerst afzonderlijke akkoorden oefenen, daarna akkoordwissels en uiteindelijk volledige liedjes.
 - Geef vooraf duidelijk aan wat er tijdens een oefening van de gebruiker verwacht wordt.
 - Zorg voor een overzichtelijke startpagina waarop niet te veel informatie of aanbevolen oefeningen tegelijk worden weergegeven.
-
-
-## CONCLUSIE
