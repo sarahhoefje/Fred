@@ -30,7 +30,7 @@ Tijdens de evaluatie van de presentatie werd duidelijk dat de interface nog vers
 
 Op basis van deze bevindingen hebben we besloten om niet met één van de drie interfaces verder te gaan. In plaats daarvan gebruiken we de opgedane inzichten en de positieve elementen uit de verschillende interfaces om een volledig nieuwe en verbeterde interface te ontwikkelen.
 
-Meer informatie kan u hier vinden: [Rapport definition](Rapport_definition.md)
+Meer informatie kan u hier vinden: [Rapport definition](../reports%20and%20protocols/Rapport_definition.md)
 ## Conclusies & implicaties
 
 Belangrijkste vereisten voor de interface
