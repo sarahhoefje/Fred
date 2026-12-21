@@ -18,7 +18,8 @@ Voor feedback te genereeren tijdens het spelen van gitaar maken we gebruik van e
 ## RESPONDENTEN
 
 De respondenten van dit onderzoek zijn personen die gitaar willen leren. 
-
+| | | |
+| :--- | :--- | :--- |
 | pseudonym | Interview datum | Interview locatie |
 | student 1 - beginner gitarist | 10 dec | school |
 | student 2 - bassist | 10 dec | school |
