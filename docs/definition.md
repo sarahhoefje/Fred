@@ -22,7 +22,7 @@ Bij wave 3 hebben we al eens gekeken naar hoe we de interface precies zouden doe
 Hiermee werden er dan weer telkens gebruikerstesten uitgevoerd. Meer informatie over de gebruikerstesten kan  hier u vinden: [Intervieuwprotocol wave 3](Intervieuw_protocol_wave_3.md)
 
 ## Resultaten
-Meer informatie kan u hier vinden: [rapport definition](Rapport definition.md)
+Meer informatie kan u hier vinden: [rapport definition](Rapport_definition.md)
 ## Conclusies & implicaties
 Definieer de belangrijkste designbeslissingen. Leg de link met de [design requirements](design_requirements.md).
 
