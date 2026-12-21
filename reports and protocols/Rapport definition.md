@@ -206,44 +206,82 @@ Bij de tweede interface ligt de nadruk meer op het sociale aspect van gitaarspel
 
 De derde interface vormt een combinatie van de eerste twee interfaces. Hierbij wordt zowel aandacht besteed aan het individuele leerproces en de feedback tijdens het oefenen als aan het sociale aspect van gitaarspelen. Op die manier worden de voordelen van zelfstandig leren gecombineerd met de mogelijkheden van sociaal en interactief oefenen.
 
-interface 1: 
-goede uitleg en visuals
-goed dat je kan zien welke akkoorden je nodig hebt bij de liedjes
-tabs van de liedjes staan duidelijk
+**Interface 1** 
+Positieve punten:
+- De uitleg is duidelijk en wordt ondersteund door goede visuals, waardoor de leerstof gemakkelijker te begrijpen is.
+- Bij elk liedje is duidelijk aangegeven welke akkoorden nodig zijn om het te kunnen spelen.
+- De tabs van de liedjes zijn overzichtelijk en goed leesbaar.
+- De aanbevolen volgende les is een handige functie. Ook het overzicht van reeds gekende akkoorden en eventuele liedjesaanbevelingen zijn een meerwaarde.
+- Het overzicht van alle akkoorden wordt als zeer nuttig ervaren. Het zou echter beter zijn om de nog niet gekende akkoorden afzonderlijk te plaatsen. Wanneer alle akkoorden samen worden getoond, kan dit de gebruiker aanzetten om meteen alle akkoorden te willen leren, wat overweldigend kan zijn.
 
-saai en veel tekst
-bij progressie geen mooie grzfiek of vooruitgangvisualisatie 
-geen optie om vrienden toe te voegen
+Verbeterpunten:
+- De interface oogt vrij saai en bevat veel tekst. Meer visuele elementen zouden de app aantrekkelijker maken.
+- Bij de progressie ontbreekt een duidelijke grafische weergave van de vooruitgang.
+- Er is geen mogelijkheid om vrienden toe te voegen, waardoor sociale interactie ontbreekt.
+- Het onderdeel 'Jouw leertraject' wordt als overbodig ervaren en voegt volgens de respondent weinig toe.
+
+**Interface 2**
+Positieve punten:
+- De interface bevat veel visuele elementen, waardoor informatie snel en gemakkelijk opgenomen kan worden.
+- De vooruitgang wordt op de startpagina kort en duidelijk weergegeven.
+- De oefeningen zijn interactiever, waardoor het leren minder aanvoelt als een schoolse activiteit.
+- Het tabblad 'Progressie' biedt een overzichtelijke weergave van de vooruitgang.
+- De streaks en de mogelijkheid om samen met anderen te oefenen, kunnen motiverend werken. Ze stimuleren gebruikers om regelmatig te oefenen en de app niet te vergeten.
+- De interface trekt meer de aandacht door haar visuele en interactieve vormgeving.
+
+Verbeterpunten:
+- De onderdelen 'Aanbevolen oefeningen' en 'Recente prestaties' nemen te veel ruimte in op de startpagina. Hierdoor kan de interface opdringerig aanvoelen.
+- De akkoorden worden niet afzonderlijk weergegeven, waardoor het moeilijker is om ze gemakkelijk terug te vinden.
+- Bij de liedjes is niet op voorhand zichtbaar welke akkoorden nodig zijn. Daardoor kan de gebruiker moeilijk inschatten of een liedje al binnen zijn of haar niveau ligt.
+- Het is niet meteen duidelijk wat een reeks of streak precies inhoudt voor bepaalde respondenten.
+- Bij oefeningen waarbij een akkoord snaar per snaar gespeeld moet worden, moet de gebruiker telkens op 'Volgende' klikken en daarna opnieuw de juiste greep aannemen. Dit maakt de oefening omslachtig.
+- Het feit dat vrienden kunnen zien hoeveel iemand heeft geoefend, wordt niet altijd als wenselijk ervaren.
+- Niet iedere gebruiker ziet het nut in van vrienden en streaks. Daarom is het belangrijk om deze functies optioneel te maken, zodat gebruikers zelf kunnen kiezen of ze hiervan gebruik willen maken.
+
+**Interface 3**
+Positieve punten:
+- De akkoorden worden op een mooie en overzichtelijke manier weergegeven.
+- Bij de liedjes is er een goed overzicht van de akkoorden die nodig zijn om het liedje te kunnen spelen. Hierdoor kan de gebruiker vooraf inschatten of het liedje haalbaar is.
+- Het is positief dat gebruikers zelf kunnen bepalen welke informatie hun vrienden over hen kunnen zien. Dit biedt meer controle over de privacy.
+  
+Verbeterpunten:
+- De gekozen stijl en vormgeving van de interface zorgen niet voor een aangenaam gevoel bij de gebruiker.
+- De persoonlijke vooruitgang staat helemaal onderaan op de startpagina. Hierdoor is deze niet onmiddellijk zichtbaar en krijgt de gebruiker minder snel inzicht in zijn of haar prestaties.
+- De akkoorden worden op basis van tellen gespeeld in plaats van op basis van maten. Dit kan verwarrend zijn voor gebruikers die gewend zijn om muziek in maten te verdelen.
+- Het is niet meteen duidelijk wanneer de gebruiker precies verwacht wordt iets te spelen. Dit wordt pas duidelijk nadat de oefening gestart is. De instructies moeten dus vooraf duidelijker worden weergegeven.
+
+**Algemene tips voor de app**
+- Zorg voor een duidelijke en aantrekkelijke weergave van de akkoorden, zodat gebruikers snel begrijpen hoe ze deze moeten spelen.
+- Zorg voor een rustige en aangename vormgeving. Een welkomstboodschap zoals 'Welkom terug!' mag bijvoorbeeld minder opvallend en opdringerig worden weergegeven.
+- Voorzie een afzonderlijk onderdeel voor favoriete liedjes, zodat gebruikers hun favoriete nummers gemakkelijk kunnen terugvinden.
+- Bouw het leerproces geleidelijk op. Laat gebruikers eerst een nieuw akkoord aanleren en vervolgens verschillende keren op de maat oefenen voordat ze het in een akkoordwissel moeten gebruiken.
+- Bij oefeningen rond akkoordwissels is het belangrijk dat gebruikers eerst de afzonderlijke akkoorden voldoende beheersen. Daarna kunnen ze geleidelijk leren om tussen de akkoorden te wisselen.
+- Geef gebruikers de mogelijkheid om akkoordwissels te oefenen zonder dat de akkoorddiagrammen voortdurend zichtbaar zijn. 
+- Bouw liedjes stapsgewijs op. Laat gebruikers eerst de benodigde akkoorden oefenen met behulp van akkoorddiagrammen en voeg daarna geleidelijk de verschillende onderdelen van het liedje samen.
+- Maak gebruik van een metronoom om gebruikers te helpen het juiste ritme en tempo aan te houden.
+- De mogelijkheid om het tempo zelf aan te passen is een belangrijke functie.
+- Vraag bij het eerste gebruik naar het huidige speelniveau van de gebruiker. Op basis daarvan kan een aangepast leertraject worden opgesteld. Dit kan bijvoorbeeld volgens een vergelijkbaar principe als bij Duolingo, waar gebruikers bij het leren van een nieuwe taal eerst hun niveau kunnen aangeven.
+- Laat gebruikers hun persoonlijke doelen instellen, zodat ze gericht naar een bepaald resultaat kunnen toewerken.
+- Geef na elke oefening feedback over de prestaties van de gebruiker. Deze feedback moet duidelijk en nuttig zijn, zonder te veel tekst of onnodige informatie te bevatten.
+- Vermijd een overdaad aan scores en cijfers. De focus moet liggen op wat de gebruiker heeft bijgeleerd en wat nog verbeterd kan worden.
+- Maak de vooruitgang visueel zichtbaar, bijvoorbeeld met een tijdlijn, grafiek of overzicht van behaalde niveaus.
+- Sociale functies zoals vrienden toevoegen, samen oefenen en streaks kunnen de motivatie verhogen. Maak deze functies echter optioneel, zodat gebruikers zelf kunnen bepalen of ze hun prestaties willen delen.
 
 
-interface 2:
-veel visuals, snel info opnemen
-duidelijk en kort overzicht van vooruitgang op homepage
-oefeningen zijn interactiever -> minder schoolgevoel
-progressie tab is overzichtelijker
-streaks, met ander mensen oefenen tof -> zorgen dat je gaat blijven oefenen en de app niet zo snel vergeten
-trekt meer de aandracht
-zeer uigebreide feedback
 
-"aanbevolen oefeningen" en "recente prestaties" overbodig, -> teveel op homepage, opdringerig gevoel
-akkoorden staan niet apart 
-bij liedjes zie je niet opvoorhand welke akkoorden je nodig hebt en dus of je het al zou aankunnen of niet
-geen apart tablad met akkoorden, alles staat een beetje onoverzichtelijk bij liedjes
-
-
-interface 3:
-mooi overzicht van de akkoorden
-liedjes goed overzicht over wat je al nodig hebt om het te kunnen spelen
-
-geen aangenaam gevoel door de stijlkeuzes
-jouw progressie staat helamaal onderaan op de homepage waardoor je niet meteen je vooruitgang kan zien
-
-
-tips in het algemeen:
-werken met de theorie van een fretboard -> makkelijker vo iem die al noten kan
-werken met metronoom
-icoontjes gebruien -> vooral visueler maken
-werken met beelden ipv lezen of met voorlezen
+**Hier moet een volgende interface dus aan voldoen:**
+- Zorg voor een duidelijke weergave van de akkoorden en voorzie hiervoor een afzonderlijk onderdeel in de interface.
+- Maak meer gebruik van iconen, afbeeldingen en visuele elementen om informatie over te brengen. Beperk lange tekstfragmenten en bied eventueel de mogelijkheid om uitleg te laten voorlezen.
+- Maak de vooruitgang duidelijk zichtbaar op de startpagina, zodat gebruikers onmiddellijk kunnen zien hoeveel ze al geleerd hebben.
+- Stem de interface af op het niveau van de gebruiker. Wanneer iemand de akkoorden al goed beheerst, zijn akkoorddiagrammen bijvoorbeeld niet langer nodig. Voor beginners blijven deze wel belangrijk.
+- Voorzie een duidelijke tijdlijn waarop gebruikers hun evolutie en de verschillende niveaus die ze hebben bereikt, kunnen volgen.
+- Bied duidelijke feedback aan, zodat gebruikers uit hun fouten kunnen leren en hun vaardigheden kunnen verbeteren.
+- Toon bij elk liedje op voorhand welke akkoorden nodig zijn, zodat gebruikers kunnen inschatten of ze het liedje al kunnen spelen.
+- Voorzie een mogelijkheid om favoriete liedjes op te slaan, zodat gebruikers deze gemakkelijk kunnen terugvinden.
+- Maak het mogelijk om het tempo van oefeningen aan te passen en voorzie eventueel een metronoom om het ritme te ondersteunen.
+- Bouw oefeningen geleidelijk op: laat gebruikers eerst afzonderlijke akkoorden oefenen, daarna akkoordwissels en uiteindelijk volledige liedjes.
+- Geef vooraf duidelijk aan wat er tijdens een oefening van de gebruiker verwacht wordt.
+- Zorg voor een overzichtelijke startpagina waarop niet te veel informatie of aanbevolen oefeningen tegelijk worden weergegeven.
 
 
 ## CONCLUSIE
