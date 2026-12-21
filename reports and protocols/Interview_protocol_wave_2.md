@@ -21,13 +21,13 @@ De interviews worden gefilmd en de feedback wordt genoteerd. De interviews duren
 ## RESPONDENTEN
 
 De respondenten van dit onderzoek zijn personen die gitaar willen leren. 
-
-| pseudonym | Interview datum | Interview locatie |
+| | | |
+| :--- | :--- | :--- |
+| **pseudonym** | **Interview datum** | **Interview locatie** |
 | student 1 - beginner gitarist | 19 nov | school |
 | student 2 - bassist | 19 nov | school |
 | student 3 - geen gitarist | 19 nov | School |
 | student 4 - geen gitarist | 19 nov | School |
-
 ---
 
 ## ONDERZOEKSVRAAG
