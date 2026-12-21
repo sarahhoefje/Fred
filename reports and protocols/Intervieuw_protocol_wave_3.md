@@ -45,27 +45,27 @@ Om de prototype testen vast te leggen worden ze gefilmd. Er wordt bij deze toest
 
 
 ### CONTEXTUELE VRAGEN
-# 1. Algemene vragen
+1. Algemene vragen
 Speelt u gitaar? Zo ja, hoelang speelt u al gitaar?
 Hoe leert u gitaar spelen?
 Wat vindt u persoonlijk de beste manier om gitaar te leren?
 Hoe belangrijk vindt u feedback tijdens het oefenen met gitaar? Waarom?
    
-# 2. Duidelijkheid en gebruiksvriendelijkheid van de interfaces
+2. Duidelijkheid en gebruiksvriendelijkheid van de interfaces
 Kon u gemakkelijk vinden waar alle functies zich bevonden?
 Wat vindt u van de mogelijkheid om vrienden toe te voegen aan de applicatie? Ziet u dit als een meerwaarde?
 Welke informatie of functies vindt u het belangrijkst om op de startpagina te zien?
 Heeft u liever korte feedback over wat er fout ging, of eerder uitgebreide feedback met uitleg en verbeterpunten? Waarom?
 Weet u na het lezen van de feedback wat u bij een volgende poging anders moet doen?
 
-# 3. Vergelijking tussen de drie interfaces
+3. Vergelijking tussen de drie interfaces
 Welke van de drie interfaces vindt u het duidelijkst? Waarom?
 Welke interface zou u persoonlijk het liefst gebruiken om gitaar te leren? Waarom?
 Welke interface gaf volgens u de duidelijkste feedback?
 Welke concrete feedback vond u het nuttigst? Waarom hielp die feedback u om te begrijpen wat u beter kon doen?
 Zou u een van deze interfaces gebruiken om gitaar te leren? Waarom wel of niet?
 
-# 4. Afsluitende vraag
+4. Afsluitende vraag
 Als u één ding mocht veranderen of verbeteren aan de drie interfaces, wat zou dat dan zijn?
 
 ---
