@@ -27,12 +27,13 @@ De interviews worden gefilmd en de feedback wordt genoteerd. De interviews duren
 ## RESPONDENTEN
 
 De respondenten van dit onderzoek zijn personen die gitaar willen leren. 
-
-| pseudonym | Interview datum | Interview locatie |
-| student 1 |  | school |
-| student 2 |  | school |
-| student 3 |  | School |
-| student 4 |  | School |
+| | | |
+| :--- | :--- | :--- |
+| **Respondent type** | **Interview datum** | **Interview locatie** |
+| student 1 | 24-10-26 | School |
+| Student 2 | 24-10-26 | School | 
+| Student 3 | 24-20-26 | School |
+| Student 4 | 25-10-26 | School |
 
 ---
 
