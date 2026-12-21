@@ -21,7 +21,7 @@ Meer informatie over de uitgevoerde testen is hier terug te vinden: [Intervieuwp
 
 ## IDEEGENERATIE
 
-Tijdens Wave 1 hebben we verschillende ideeën bedacht om feedback en ondersteuning te bieden tijdens het gitaarspelen. Hiervoor hebben we ons vooral gefocused op hoe we ervoor kunnen zorgen dat je tijdens het spelen beter weet waar je je vingers moet plaatsen en je ze moet plaatsen. Hiervoor werden er meerdere ideeen bedacht. Uit die ideeen hebben we er 3 gekozen om mee verder te gaan. We hebben ervoor gekozen om ledlampjes in de nek van de gitaar te steken zodat je kan zie waar je vinger geplaatst moeten worden. Voor het volgende idee hebben we het zelfde systeem maar dan in een add-on. Voor het derde idee hebben we een handschoen die je vingerpositie an opmeten tijdens het spelen van gitaar en zo specifieke feedback kan genereeren tijdens het spelen van gitaar. 
+Tijdens Wave 1 hebben we verschillende ideeën bedacht om feedback en ondersteuning te bieden tijdens het gitaarspelen. Hiervoor hebben we ons vooral gefocused op hoe we ervoor kunnen zorgen dat je tijdens het spelen beter weet waar je je vingers moet plaatsen en je ze moet plaatsen. Hiervoor werden er meerdere ideeen bedacht. Uit die ideeen hebben we er 3 gekozen om mee verder te gaan. We hebben ervoor gekozen om leds in de nek van de gitaar te steken zodat je kan zie waar je vinger geplaatst moeten worden. Voor het volgende idee hebben we het zelfde systeem maar dan in een add-on. Voor het derde idee hebben we een handschoen die je vingerpositie an opmeten tijdens het spelen van gitaar en zo specifieke feedback kan genereeren tijdens het spelen van gitaar. 
 
 <div align="center">
   <img src="../img/Schets add-on.jpg" height="200">
@@ -76,14 +76,14 @@ Ook is het vervelend dat de batterijduur relatief kort is. Je kan nammelijk maar
 
 # CONCLUSIE
 Beantwoording op onderzoeksvraag: "Welk systeem is het meest aangenaam om te gebruiken tijdens het gitaarspelen?"
-Uit wave 1 hebben we besloten om verder te gaan op de ledjes in de gitaar. Hoewel de add-on een groot voordeel biedt is het niet mogelijk door het gebrek aan ruimte. De Manus-Gloves kunnen ook een goede oplossing bieden als er wat aanpassingen aan gemaakt worden, maar ook dan zullen niet alle problemen opgelost zijn. De ledjes leken voor ons de beste manier om ondersteuning te bieden tijdens het spelen. 
+Op basis van wave 1 hebben we besloten om verder te werken met de leds die in de gitaar geïntegreerd worden. Hoewel de add-on een groot voordeel biedt doordat er geen nieuwe gitaar aangekocht moet worden, blijkt deze oplossing niet haalbaar door het gebrek aan beschikbare ruimte. De Manus-Gloves kunnen ook een goede oplossing bieden als er wat aanpassingen aan gemaakt worden, maar ook dan zullen niet alle problemen opgelost zijn. Daarom lijken de leds voor ons de meest geschikte oplossing. Ze bieden eenvoudige en duidelijke visuele ondersteuning tijdens het gitaarspelen. Hierdoor kan de gebruiker zich beter concentreren op het correct plaatsen van de vingers. Dit maakt het leerproces toegankelijker en aangenamer, vooral voor beginnende gitaristen.
 
 ---
 
 # WAVE 2
 
 ## IDEEGENERATIE
-Bij deze wave zijn we vooral opzoek gegaan naar de beste manier om de ledjes te integreeren in de gitaar. 
+Tijdens deze wave hebben we vooral onderzocht hoe we de leds het best in de gitaar kunnen integreren. Hierbij lag de nadruk op het vinden van de meest geschikte plaatsing, zodat de leds tijdens het gitaarspelen goed zichtbaar zijn voor de gebruiker.
 <div align="center">
   <img src="../img/schets fret schuin.jpg" height="200">
   <img src="../img/schets ledjes bovenaan.jpg" height="200">
@@ -121,7 +121,7 @@ Bovenaan (net na het vorige fretdraadje): Het lampje blijft tijdens het spelen m
 Om de zichtbaarheid te verhogen hebben we ook gekeken naar hoe we de nek van de gitaar kunnen aanpassen om de zichtbaarheid van de ledjes te verbeteren. Hiervoor hebben we een afschuining gemaakt hierdoor kan je elk ledje op een duidelijke manier zien. 
 
 # CONCLUSIE
-
+Uit deze wave hebben we besloten om verder te werken met een ledstrip die onderaan de fret geplaatst wordt. Door de ledstrip onderaan de fret te plaatsen, wordt de gebruiker intuïtief aangemoedigd om zijn of haar vingers op de juiste positie te plaatsen. Dit zorgt ervoor dat de gebruiker minder moet nadenken over waar de vingers precies moeten komen en zich meer kan concentreren op het correct spelen van de akkoorden. Daarnaast heeft het gebruik van een ledstrip verschillende technische voordelen. Zo zijn de ledjes al met elkaar verbonden, waardoor er minder afzonderlijke bedrading nodig is. Dit maakt het eenvoudiger om de elektronica in de gitaar te integreren en zorgt ervoor dat er minder losse verbindingen nodig zijn. Hierdoor lijkt dit de meest geschikte oplossing om verder te ontwikkelen.
 
 ---
 
