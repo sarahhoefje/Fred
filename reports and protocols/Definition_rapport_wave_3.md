@@ -1,6 +1,6 @@
 # WAVE 3
 ## INTRODUCTIE
-
+Tijdens wave 3 lag de focus op het ontwerp en de vormgeving van de interface. We begonnen met een eenvoudige papieren versie, die we op basis van de feedback uit de gebruikerstesten stap voor stap verder hebben uitgewerkt. Dit leidde uiteindelijk tot drie verschillende interactieve interfaces. Hierbij onderzochten we vooral welke elementen en functionaliteiten gebruikers belangrijk vinden en waar ze belang aan hechten bij het gebruik van een interface.
 
 ## ONDERZOEKSVRAAG
 Bij **Wave 3** werden interfaces van de app getest. Er zijn een paar verschillende versies met Figma gemaakt en door gebruikers getest. Er werd de onderzoeksvraag gestelt: "Hoe brengen we de functies die de app moet kunnen over op een duidelijke manier?"
