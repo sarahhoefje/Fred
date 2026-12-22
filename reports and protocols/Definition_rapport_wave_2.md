@@ -3,7 +3,7 @@
 
 Tijdens wave 1 werden drie verschillende manieren van feedback getest: ledjes in de gitaar, een externe add-on en handschoenen met sensoren. Uit de gebruikerstesten bleek dat de ledjes in de gitaar de meest geschikte oplossing waren. Daarom werd besloten om hiermee verder te werken. In wave 2 bouwen we voort op deze keuze door verschillende plaatsingen en uitvoeringen van de ledjes te testen. Hierbij onderzoeken we vooral hoe de ledjes zo zichtbaar mogelijk gemaakt kunnen worden en hoe ze het best in de gitaar geïntegreerd kunnen worden, zonder het speelcomfort te beïnvloeden.
 
-Uitgebreidere informatie over wave 1 kan u hier vinden: [rapport wave 1](Definition_rapport_wave1.md) 
+Uitgebreidere informatie over wave 1 kan u hier vinden: [rapport wave 1](Definition_rapport_wave_1.md) 
 ## ONDERZOEKSVRAAG
 Bij Wave 2 zijn we verdergegaan met de meest veelbelovende methode uit Wave 1. Hierop hebben we verschillende iteraties gemaakt om te onderzoeken welke methode het beste werkt om de leds in de gitaar te verwerken. Hierbij staat de onderzoeksvraag: "Op welke manier kunnen de ledjes worden geplaatst in of aan de gitaar, dat het zicht voor de speler duidelijk is?" centraal.
 
