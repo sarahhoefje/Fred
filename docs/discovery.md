@@ -36,7 +36,7 @@ Onderzoek gebeurde door onderzoek naar de gebruiker, door interviews af te nemen
 | Fysiek of app | De overduidelijke meerderheid verkiest een fysiek instrument boven (enkel) een app, omdat het toch echter aanvoelt bij een echt instrument. De klank van een instrument klinkt sowieso altijd beter dan het geluid van een gsm. De werking van het instrument en het fysieke aanraken (fijne motoriek) vinden ze ook een leuk en belangrijk aspect van een instrument leren. |
 | Gamificatie | Werd door velen als goede oplossing voor lage motivatie gezien. De geïnterviewden waren hierbij enkel jongeren, dus deze resultaten moeten bij een bredere doelgroep worden herbekeken. |
 
-*Voor meer informatie, zie ook:* [Interview-deel1 protocol](<../reports and protocols/Interview-deel1_protocol.md>)
+*Voor meer informatie, zie ook:* [protocol](<../reports and protocols/Discovery_protocol_interviews-deel1.md>) en [rapport](<../reports and protocols/Discovery_rapport_interviews-deel1.md>)
 
 **Benchmarking** <br>
 | | | |
@@ -47,7 +47,7 @@ Onderzoek gebeurde door onderzoek naar de gebruiker, door interviews af te nemen
 | Motivatie | Guitar Hero, Clone Hero, Rocksmith, Chordify, Artie | Eigen nummers kiezen zorgt voor meer motivatie. Aangepaste moeilijkheden en muziek die wacht op de speler zorgen voor goede begeleiding. |
 | Ritme | Metronoom, Metronome Beats, Soundbrenner Pulse | Gehoor/trillingen werken beter dan visuele elementen, want spelers kijken naar hun handen of bladmuziek. |
 
-*Voor meer info, zie ook:* [Benchmarking protocol](<../reports and protocols/Benchmarking_protocol.md>)
+*Voor meer info, zie ook:* [protocol](<../reports and protocols/Discovery_protocol_benchmarking.md>) en [rapport](<../reports and protocols/Discovery_rapport_benchmarking.md>)
 
 **Interviews – deel 2: gitaristen (n=4)** <br>
 | | | 
@@ -60,7 +60,7 @@ Onderzoek gebeurde door onderzoek naar de gebruiker, door interviews af te nemen
 | Ritme aanhouden, niet te vroeg/laat op de maat spelen. | 2 |
 | Onthouden van nieuwe vingerzettingen. | 1 |
 
-*Voor meer info, zie ook: [Interview-deel1 protocol](<../reports and protocols/Interview-deel2_protocol.md>)
+*Voor meer info, zie ook: [protocol](<../reports and protocols/Discovery_protocol_interviews-deel2.md>) en [rapport](<../reports and protocols/Discovery_rapport_interviews-deel2.md>)
 
 **Feedback:** iedereen wil feedback. Tijdens het spelen en na het spelen. Visuele feedback of trillingen hebben de voorkeur bij de interviews. Belangerijk is dat de feedback mag niet storend zijn. <br>
 **Huidig leerproces:** maken gebruik van tablet of laptop met mp3's van de gitaarles. Ze beginnen met akkoorden zonder muziek, gaan daarna naar ritme en strumpatroon, en zetten het tempo eerst trager. <br>
