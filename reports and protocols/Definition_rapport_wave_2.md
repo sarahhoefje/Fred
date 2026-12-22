@@ -11,7 +11,7 @@ Bij Wave 2 zijn we verdergegaan met de meest veelbelovende methode uit Wave 1. H
 ## ONDERZOEKSMETHODE
 Tijdens wave 2 hebben we opnieuw gebruikerstesten uitgevoerd bij personen die tot onze vooropgestelde doelgroep behoren. Hierbij werden de verschillende iteraties van de ledjes getest om te bepalen welke plaatsing en vormgeving het meest geschikt zijn tijdens het gitaarspelen. Op basis van hun ervaringen en feedback konden we de zichtbaarheid, het gebruiksgemak en de positionering van de ledjes verder evalueren en bepalen met welke oplossing we het best verder konden gaan.
 
-Meer informatie over de uitgevoerde testen is hier terug te vinden: [Intervieuwprotocol wave 2](Definition_protocol_intervieuws-wave2.md) 
+Meer informatie over de uitgevoerde testen is hier terug te vinden: [Intervieuwprotocol wave 2](Definition_protocol_interviews-wave2.md) 
 
 
 
