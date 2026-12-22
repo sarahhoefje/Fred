@@ -1,6 +1,14 @@
 # WAVE 3
+## INTRODUCTIE
 
+
+## ONDERZOEKSVRAAG
 Bij **Wave 3** werden interfaces van de app getest. Er zijn een paar verschillende versies met Figma gemaakt en door gebruikers getest. Er werd de onderzoeksvraag gestelt: "Hoe brengen we de functies die de app moet kunnen over op een duidelijke manier?"
+
+## ONDERZOEKSMETHODE
+Tijdens wave 3 hebben we opnieuw gebruikerstesten uitgevoerd bij personen die tot onze vooropgestelde doelgroep behoren. Hierbij werden de verschillende interactieve interfaces getest om te achterhalen hoe gebruikers de structuur, vormgeving en functionaliteiten ervaren. Op basis van hun ervaringen en feedback konden we de sterke en zwakke punten van elke interface identificeren en bepalen welke elementen we konden meenemen naar het uiteindelijke ontwerp.
+
+Meer informatie over de uitgevoerde testen is hier terug te vinden: [Intervieuwprotocol wave 3](Intervieuw_protocol_wave_3.md)
 
 ## IDEEGENERATIE
 <div align="center">
