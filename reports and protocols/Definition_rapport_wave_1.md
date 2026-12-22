@@ -1,16 +1,21 @@
 
 # RAPPORT
+## INTRODUCTIE
+Dit storyboard toont hoe een beginnende gitarist moeilijkheden ervaart tijdens het leren gitaarspelen. In het begin lukt het niet om de juiste akkoorden te spelen en raakt de gebruiker gefrustreerd doordat hij of zij niet goed weet waar en hoe de vingers geplaatst moeten worden.
 
-## ONDERZOEKSVRAGEN
+Daarom gaat de gebruiker op zoek naar hulpmiddelen die het leerproces eenvoudiger kunnen maken. Tijdens deze zoektocht ontdekt hij of zij FRED, een systeem waarbij ledlampjes in de hals van de gitaar geïntegreerd zijn. Deze lampjes geven visueel aan waar de vingers geplaatst moeten worden om een akkoord correct te spelen.
 
-Bij **Wave 1** zijn we op zoek gegaan naar de beste manier om feedback en ondersteuning te genereren tijdens het spelen van gitaar. Hierbij stond de volgende onderzoeksvraag centraal: "Welk systeem is het meest aangenaam om te gebruiken tijdens het gitaarspelen?".
+Tijdens het oefenen geeft de bijhorende app feedback wanneer er onder andere een akkoord gespeeld wordt. Wanneer een vinger verkeerd geplaatst wordt, laat de app weten welke vinger fout staat, zodat de gebruiker dit meteen kan verbeteren.
 
+Dankzij deze combinatie van visuele ondersteuning en gerichte feedback wordt het eenvoudiger om akkoorden aan te leren en fouten te corrigeren. Hierdoor krijgt de gebruiker meer zelfvertrouwen, verloopt het leerproces vlotter en wordt gitaarspelen opnieuw leuker.
+
+## ONDERZOEKSVRAAG
+Bij Wave 1 zijn we op zoek gegaan naar de beste manier om feedback en ondersteuning te bieden tijdens het gitaarspelen. Hierbij vertrokken we vanuit het probleem dat beginnende gitaristen vaak moeite hebben met het correct plaatsen van hun vingers en het aanleren van akkoorden. Het storyboard toont deze moeilijkheden en hoe FRED hierop een oplossing kan bieden. Hierbij stond de volgende onderzoeksvraag centraal: "Welk systeem is het meest aangenaam om te gebruiken tijdens het gitaarspelen?".
 
 ## ONDERZOEKSMETHODE
+Tijdens wave 1 hebben we gebruikerstesten uitgevoerd bij personen die tot onze vooropgestelde doelgroep behoren. Hierbij werden de verschillende prototypes getest om te achterhalen hoe gebruikers deze ervaren tijdens het gitaarspelen. Op basis van hun ervaringen en feedback konden we de sterke en zwakke punten van elke oplossing identificeren en bepalen met welk prototype we het best verder konden gaan.
 
-Zowel bij Wave 1, Wave 2 als bij Wave 3 hebben we gebruikerstesten uitgevoerd binnen onze doelgroep. 
-
-Meer informatie over de uitgevoerde testen is hier terug te vinden: [Intervieuwprotocol wave 1](Intervieuw_protocol_wave_1.md) [Intervieuwprotocol wave 2](Intervieuw_protocol_wave_2.md) [Intervieuwprotocol wave 3](Intervieuw_protocol_wave_3.md)
+Meer informatie over de uitgevoerde testen is hier terug te vinden: [Intervieuwprotocol wave 1](Intervieuw_protocol_wave_1.md)
 
 ---
 
