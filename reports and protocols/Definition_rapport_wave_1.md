@@ -74,11 +74,3 @@ Ook is het vervelend dat de batterijduur relatief kort is. Je kan nammelijk maar
 # CONCLUSIE
 Beantwoording op onderzoeksvraag: "Welk systeem is het meest aangenaam om te gebruiken tijdens het gitaarspelen?"
 Op basis van wave 1 hebben we besloten om verder te werken met de leds die in de gitaar geïntegreerd worden. Hoewel de add-on een groot voordeel biedt doordat er geen nieuwe gitaar aangekocht moet worden, blijkt deze oplossing niet haalbaar door het gebrek aan beschikbare ruimte. De Manus-Gloves kunnen ook een goede oplossing bieden als er wat aanpassingen aan gemaakt worden, maar ook dan zullen niet alle problemen opgelost zijn. Daarom lijken de leds voor ons de meest geschikte oplossing. Ze bieden eenvoudige en duidelijke visuele ondersteuning tijdens het gitaarspelen. Hierdoor kan de gebruiker zich beter concentreren op het correct plaatsen van de vingers. Dit maakt het leerproces toegankelijker en aangenamer, vooral voor beginnende gitaristen.
-
-
-- Toon bij elk liedje op voorhand welke akkoorden nodig zijn, zodat gebruikers kunnen inschatten of ze het liedje al kunnen spelen.
-- Voorzie een mogelijkheid om favoriete liedjes op te slaan, zodat gebruikers deze gemakkelijk kunnen terugvinden.
-- Maak het mogelijk om het tempo van oefeningen aan te passen en voorzie eventueel een metronoom om het ritme te ondersteunen.
-- Bouw oefeningen geleidelijk op: laat gebruikers eerst afzonderlijke akkoorden oefenen, daarna akkoordwissels en uiteindelijk volledige liedjes.
-- Geef vooraf duidelijk aan wat er tijdens een oefening van de gebruiker verwacht wordt.
-- Zorg voor een overzichtelijke startpagina waarop niet te veel informatie of aanbevolen oefeningen tegelijk worden weergegeven.
