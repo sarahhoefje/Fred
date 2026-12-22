@@ -14,8 +14,13 @@ Er wordt onderzocht hoe we een instrument leren spelen leuker of makkelijker mak
 ## Resultaten
 ### 1. Moeite bij gitaarspelen
 Op Grafiek 1 is een overzicht weergegeven van de verschillende antwoorden op deze vraag.
- 
-*Grafiek 1: Waar hebben mensen moeite mee bij het leren gitaar spelen?*<br>
+
+ <div align="center">
+  <img src="../img/Moeite_gitaarspelen.png" height="200">
+</div>
+
+*Grafiek 1: Waar hebben mensen moeite mee bij het leren gitaar spelen?*
+
 Vrijwel iedereen heeft moeite met het positioneren van de vingers op de juiste snaar of frets. De drukkracht van de vingers op de snaar heeft hierbij een belangrijke rol. De vingers zijn bij vele niet zo soepel, en moeilijk te controleren. Om dan nog een harde drukkracht uit te oefenen met een vinger die een moeilijke houding aan heeft, is een uitdaging.<br>
 Zoals net vermeld, is het moeilijk te controleren hoe je je vingers positioneert op de frets. Daarom is het ook moeilijk te weten waar je vingers staan zonder te kijken. Bij het oefenen wordt er veel tijd hieraan besteed, omdat je telkens naar je hand moet kijken en je vingers juist positioneren. Door het kijken naar je hand tijdens het oefenen, is de houding die ze aannemen niet meer comfortabel.<br>
 Bij het aanleren van een nieuw liedje, vinden velen het te snel gaan. Het pauzeren en terugspoelen van een liedje tijdens het oefenen is zeer vervelend, omdat beide handen nodig zijn om gitaar te spelen.
@@ -36,9 +41,16 @@ Een digitale gitaar stond de meeste niet zo aan. Een simpele akoestische gitaar 
 
 ### 5. Feedback 
 Iedereen heeft hier positief op geantwoord! Dit is te zien op Grafiek 2.
- 
-*Grafiek 2: feedback bij het oefenen*<br>
+
+ <div align="center">
+  <img src="../img/Feedback.png" height="200">
+</div>
+
+*Grafiek 2: feedback bij het oefenen*
+
 Het is duidelijk dat feedback dus zeer gewenst is. Omdat de verdeling tussen feedback na of tijdens het spelen ongeveer gelijk is, zullen beide opties mogelijk zijn naargelang de gebruiker wenst. <br>
+
+### 6. Soort feedback
 Visuele elementen van feedback waren het meest gewenst. Ook werd door één iemand gezegd dat feedback die je voelt, zoals trillingen ook interessant kan zijn. Maar het is belangrijk dat de feedback tijdens het spelen niet storend is.<br>
 De feedback na het spelen zal worden weergegeven als onder andere een overzicht van juist of fout gespeelde noten. Door deze feedback kan er in het leerproces bijvoorbeeld ook rekening gehouden worden met de moeilijkheidsgraden.
 
