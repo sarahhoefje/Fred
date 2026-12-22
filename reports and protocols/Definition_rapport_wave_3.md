@@ -1,5 +1,7 @@
 # WAVE 3
 
+Bij **Wave 3** werden interfaces van de app getest. Er zijn een paar verschillende versies met Figma gemaakt en door gebruikers getest. Er werd de onderzoeksvraag gestelt: "Hoe brengen we de functies die de app moet kunnen over op een duidelijke manier?"
+
 ## IDEEGENERATIE
 <div align="center">
   <img src="../img/papier app p1.jpg" height="200" width="300">
