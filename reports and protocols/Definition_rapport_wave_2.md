@@ -1,6 +1,13 @@
 # WAVE 2
+## INTRODUCTIE
 
-Bij **Wave 2** zijn we verdergegaan met de meest veelbelovende methode uit Wave 1. Hierop hebben we verschillende iteraties gemaakt om te onderzoeken welke methode het beste werkt om de leds in de gitaar te verwerken. Hierbij staat de onderzoeksvraag: "Op welke manier kunnen de ledjes worden geplaatst in of aan de gitaar, dat het zicht voor de speler duidelijk is?" centraal.
+## ONDERZOEKSVRAAG
+Bij Wave 2 zijn we verdergegaan met de meest veelbelovende methode uit Wave 1. Hierop hebben we verschillende iteraties gemaakt om te onderzoeken welke methode het beste werkt om de leds in de gitaar te verwerken. Hierbij staat de onderzoeksvraag: "Op welke manier kunnen de ledjes worden geplaatst in of aan de gitaar, dat het zicht voor de speler duidelijk is?" centraal.
+
+## ONDERZOEKSMETHODE
+Tijdens wave 2 hebben we opnieuw gebruikerstesten uitgevoerd bij personen die tot onze vooropgestelde doelgroep behoren. Hierbij werden de verschillende iteraties van de ledjes getest om te bepalen welke plaatsing en vormgeving het meest geschikt zijn tijdens het gitaarspelen. Op basis van hun ervaringen en feedback konden we de zichtbaarheid, het gebruiksgemak en de positionering van de ledjes verder evalueren en bepalen met welke oplossing we het best verder konden gaan.
+
+Meer informatie over de uitgevoerde testen is hier terug te vinden: [Intervieuwprotocol wave 2](Intervieuw_protocol_wave_2.md) 
 
 
 
