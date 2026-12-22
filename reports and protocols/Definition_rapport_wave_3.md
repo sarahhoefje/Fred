@@ -5,7 +5,6 @@ Bij **Wave 3** werden interfaces van de app getest. Er zijn een paar verschillen
 ## IDEEGENERATIE
 <div align="center">
   <img src="../img/papier app p1.jpg" height="200" width="300">
-  <img src="../img/papier app p2.jpg" height="200" width="300">
   <img src="../img/papier app p3.jpg" height="200" width="300">
   <img src="../img/papier app p4.jpg" height="200" width="300">
   <img src="../img/papier app p5.jpg" height="200" width="300">

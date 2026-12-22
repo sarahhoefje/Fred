@@ -8,11 +8,16 @@ In Wave 2 bouwden we verder op de meest veelbelovende oplossing uit Wave 1. Aan 
 Tijdens Wave 3 lag de focus op het testen van de appinterfaces. Hiervoor werden verschillende ontwerpen uitgewerkt in Figma en vervolgens voorgelegd aan gebruikers om te testen. De onderzoeksvraag die hierbij centraal stond, was: "Hoe brengen we de functies die de app moet kunnen over op een duidelijke manier?"
 
 ## Materiaal & methoden
-
+<div align="center">
+  <img src="../img/Overzicht prototypes wave 1.png" height="150">
+</div>
 Tijdens wave 1 hebben we drie verschillende manieren van feedback getest tijdens het gitaarspelen. Bij het eerste prototype worden er ledlampjes in de gitaar geplaatst. Deze geven aan waar de gebruiker zijn of haar vingers moet plaatsen om een akkoord of lied te spelen. Het tweede prototype is gelijkaardig aan het eerste. Ook dit prototype werkt met ledlampjes. Het verschil is dat de ledlampjes en sensoren niet in de gitaar zitten, maar op een soort add-on die tussen de snaren en de hals van de gitaar geplaatst kan worden. Het laatste prototype maakt gebruik van handschoenen die tijdens het gitaarspelen gedragen worden. De handschoenen registreren hoe de gebruiker zijn of haar vingers plaatst en kunnen daardoor gerichtere feedback geven over de vingerpositie.
 
 Deze prototypes werden vervolgens door gebruikers getest, zodat we met de best mogelijke optie verder konden gaan. Meer informatie over de gebruikerstesten is hier te vinden: [Interviewprotocol wave 1](Interview_protocol_wave_1.md).
 
+<div align="center">
+  <img src="../img/Overzicht prototypes wave 2.png" height="300">
+</div>
 Tijdens wave 2 zijn we verdergegaan met de ledlampjes in de gitaar. Hierbij hebben we vier verschillende iteraties gemaakt. Bij de eerste prototypes werden de ledlampjes aan de boven- of onderkant van een fret geplaatst. Bij de andere prototypes werd er een afschuining in de fret gemaakt, waardoor de ledlampjes extra goed zichtbaar zijn. Ten slotte werden er prototypes gemaakt met een ledstrip om te onderzoeken of dit een betere oplossing zou zijn dan afzonderlijke ledlampjes.
 
 Deze prototypes werden opnieuw getest bij gebruikers. Hierbij werd vooral gekeken naar waar de gebruiker zijn of haar vingers op een natuurlijke manier zou plaatsen en waar de ledlampjes het best zichtbaar waren. Meer informatie over de gebruikerstesten is hier te vinden: [Interviewprotocol wave 2](Interview_protocol_wave_2.md).
