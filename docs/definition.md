@@ -3,8 +3,8 @@
 # Definition
 
 ## Doestellingen
-In deze fase onderzochten we hoe we op een zo efficiënt en aangenaam mogelijke manier feedback konden geven tijdens het gitaarspelen. Tijdens Wave 1 gingen we op zoek naar de meest geschikte methode om feedback en begeleiding te voorzien terwijl iemand gitaar speelt. Hierbij stond de onderzoeksvraag "Welk systeem is het meest aangenaam om te gebruiken tijdens het gitaarspelen?" centraal. 
-In Wave 2 bouwden we verder op de meest veelbelovende oplossing uit Wave 1. Aan de hand van verschillende iteraties onderzochten we hoe de ledjes het best in of op de gitaar geïntegreerd konden worden. De centrale onderzoeksvraag hierbij was: "Op welke manier kunnen de ledjes worden geplaatst in of aan de gitaar, dat het zicht voor de speler duidelijk is?"
+In deze fase onderzochten we hoe we op een zo efficiënt en aangenaam mogelijke manier feedback konden geven tijdens het gitaarspelen. Tijdens Wave 1 gingen we op zoek naar de meest geschikte methode om feedback en begeleiding te voorzien terwijl iemand gitaar speelt. Hierbij stond de onderzoeksvraag "Welk systeem is het meest aangenaam om te gebruiken tijdens het gitaarspelen?" centraal.<br>
+In Wave 2 bouwden we verder op de meest veelbelovende oplossing uit Wave 1. Aan de hand van verschillende iteraties onderzochten we hoe de ledjes het best in of op de gitaar geïntegreerd konden worden. De centrale onderzoeksvraag hierbij was: "Op welke manier kunnen de ledjes worden geplaatst in of aan de gitaar, dat het zicht voor de speler duidelijk is?"<br>
 Tijdens Wave 3 lag de focus op het testen van de appinterfaces. Hiervoor werden verschillende ontwerpen uitgewerkt in Figma en vervolgens voorgelegd aan gebruikers om te testen. De onderzoeksvraag die hierbij centraal stond, was: "Hoe brengen we de functies die de app moet kunnen over op een duidelijke manier?"
 
 ## Materiaal & methoden
