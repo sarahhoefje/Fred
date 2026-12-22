@@ -8,7 +8,7 @@ Bij **Wave 3** werden interfaces van de app getest. Er zijn een paar verschillen
 ## ONDERZOEKSMETHODE
 Tijdens wave 3 hebben we opnieuw gebruikerstesten uitgevoerd bij personen die tot onze vooropgestelde doelgroep behoren. Hierbij werden de verschillende interactieve interfaces getest om te achterhalen hoe gebruikers de structuur, vormgeving en functionaliteiten ervaren. Op basis van hun ervaringen en feedback konden we de sterke en zwakke punten van elke interface identificeren en bepalen welke elementen we konden meenemen naar het uiteindelijke ontwerp.
 
-Meer informatie over de uitgevoerde testen is hier terug te vinden: [Intervieuwprotocol wave 3](Intervieuw_protocol_wave_3.md)
+Meer informatie over de uitgevoerde testen is hier terug te vinden: [Intervieuwprotocol wave 3](Definition_protocol_interviews-wave_3.md)
 
 ## IDEEGENERATIE
 <div align="center">
