@@ -1,5 +1,10 @@
 # WAVE 2
 
+Bij **Wave 2** zijn we verdergegaan met de meest veelbelovende methode uit Wave 1. Hierop hebben we verschillende iteraties gemaakt om te onderzoeken welke methode het beste werkt om de leds in de gitaar te verwerken. Hierbij staat de onderzoeksvraag: "Op welke manier kunnen de ledjes worden geplaatst in of aan de gitaar, dat het zicht voor de speler duidelijk is?" centraal.
+
+
+
+
 ## IDEEGENERATIE
 Tijdens deze wave hebben we vooral onderzocht hoe we de leds het best in de gitaar kunnen integreren. Hierbij lag de nadruk op het vinden van de meest geschikte plaatsing, zodat de leds tijdens het gitaarspelen goed zichtbaar zijn voor de gebruiker.
 <div align="center">
