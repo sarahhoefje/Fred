@@ -1,7 +1,7 @@
 # RAPPORT INTERVIEWS DEEL1
 ## Doelstelling
 Er wordt onderzocht hoe we een instrument leren spelen leuker of makkelijker maken. Daarnaast is het doel meer te weten komen over jongeren hun manier van denken en meningen over AI in de muziekindustrie en over het algemeen gebruik errond. Ook worden er vragen gesteld over de tijdsbesteding aan sociale media of games (op de gsm). Door dit gebruikersinterview worden een aantal basis-statements onderbouwd die een grote impact hebben op de uitwerking van het product.<br>
-**Research questions**
+**Research questions**<br>
 Hoofonderzoeksvraag: Op welke manier kunnen we een instrument leren spelen leuker of makkelijker maken?
 1.	Waarom spelen jongeren die interesse hebben in muziek geen instrument?
 2.	Spelen er veel jongeren een instrument of zouden ze er een willen spelen?
@@ -15,18 +15,26 @@ Hoofonderzoeksvraag: Op welke manier kunnen we een instrument leren spelen leuke
 ### 1. Wat houdt jongeren tegen om een instrument te leren?
 Op Grafiek 1 is te zien wat de verschillende antwoorden waren op deze vraag.
  
-Grafiek 1: Waarom spelen jongeren geen instrument?
+<div align="center">
+  <img src="../img/Waarom_geen_instrument.png" height="200">
+</div>
+*Grafiek 1: Waarom spelen jongeren geen instrument?*<br>
 Hieruit blijkt dat jongeren te weinig tijd hebben om een instrument te leren spelen, door het drukke studentenleven en school. Lessen volgen of bladmuziek te leren lijkt te veel gedoe en neemt te veel tijd in beslag. Ook hebben velen het gevoel dat ze niet de motivatie ervoor hebben. Deze 3 factoren hangen samen, zoals door een persoon gezegd werd: “Door het hebben van niet veel tijd om te oefenen ben ik bang om mijn vooruitgang te verliezen, waardoor alle moeite voor niets is. Hierdoor heb ik ook al niet de motivatie om eraan te beginnen.” Daarnaast vinden een aantal het ook te duur om een instrument te kopen of om lessen te volgen, voor de lage hoeveelheid dat ze het instrument gebruiken.<br>
 Bij het doorvragen als er gezegd werd dat de motivatie laag ligt, gingen er vele akkoord dat het gamifyen van het leerproces een goede oplossing zou zijn. 
 
 ### 2. Spelen er veel jongeren een instrument of zouden ze er een willen spelen?
 Op Grafiek 2 is een overzicht te zien van de verschillende antwoorden op de vraag of er veel jongeren op dit moment een instrument bespelen.
- 
-Grafiek 2: Vordering in een instrument bij jongeren<br>
+<div align="center">
+  <img src="../img/Vordering_instrument" height="200">
+</div>
+*Grafiek 2: Vordering in een instrument bij jongeren*<br>
 Hieruit blijkt dat meer dan de helft geen instrument speelt. Natuurlijk kan er uit deze steekproef van jongeren geen veralgemeende conclusie genomen worden. <br>
+
 Op grafiek 3 wordt getoond dat er toch veel jongeren wel een instrument willen leren spelen.
- 
-Grafiek 3: Interesse in instrumenten<br>
+<div align="center">
+  <img src="../img/Instrumenten.png" height="200">
+</div>
+*Grafiek 3: Interesse in instrumenten*<br>
 De meerderheid wil gitaar of piano leren spelen. Uit een kort benchmarkonderzoek over piano’s, heb ik besloten dat er meer nood is aan een gitaarhulpmiddel dan een pianohulpmiddel. Voor de piano zijn er al veel goed uitgewerkte oplossingen, en daarnaast lijkt gitaar me een leuke uitdaging. <br>
 Door deze beslissing heb ik achteraf besloten om een 2de keer interviews af te nemen, met mensen die gitaarspelen. Moest ik een product maken dat het leerproces van gitaarspelen vergemakkelijkt, zouden niet énkel jongeren het gebruiken. De doelgroep moet dus verbreed worden en meer gericht op gitaarspelers.
 
@@ -38,8 +46,10 @@ En anderen hebben er geen mening over of vinden het gewoon prima zolang het mooi
 
 ### 4. Fysiek instrument of een app?
 Op Grafiek 4 wordt een weergave getoond van de antwoorden op deze vraag.
- 
-Grafiek 4: Fysiek of digitaal een instrument leren<br>
+<div align="center">
+  <img src="../img/Fysiek_Digitaal_instrument.png" height="200">
+</div>
+*Grafiek 4: Fysiek of digitaal een instrument leren*<br>
 De overduidelijke meerderheid verkiest een fysiek instrument boven (enkel) een app, omdat het toch echter aanvoelt bij een echt instrument. De klank van een instrument klinkt sowieso altijd beter dan het geluid van een gsm. De werking van het instrument en het fysieke aanraken (fijne motoriek) vinden ze ook een leuk en belangrijk aspect van een instrument leren. Daarom zal er ook een fysiek product gemaakt worden. Hierbij is de vraag of er een volledig instrument gemaakt wordt, of het eerder iets is wat als extra gebruikt wordt met/naast het instrument. 
 
 ### 5. Waar hebben degene die wél een instrument spelen moeite mee en wat zijn hun oplossingen?
