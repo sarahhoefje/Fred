@@ -1,6 +1,9 @@
 
 # RAPPORT
 ## INTRODUCTIE
+<div align="center">
+  <img src="../img/Storyboard.jpg height="200">
+</div>
 Dit storyboard toont hoe een beginnende gitarist moeilijkheden ervaart tijdens het leren gitaarspelen. In het begin lukt het niet om de juiste akkoorden te spelen en raakt de gebruiker gefrustreerd doordat hij of zij niet goed weet waar en hoe de vingers geplaatst moeten worden.
 
 Daarom gaat de gebruiker op zoek naar hulpmiddelen die het leerproces eenvoudiger kunnen maken. Tijdens deze zoektocht ontdekt hij of zij FRED, een systeem waarbij ledlampjes in de hals van de gitaar geïntegreerd zijn. Deze lampjes geven visueel aan waar de vingers geplaatst moeten worden om een akkoord correct te spelen.
