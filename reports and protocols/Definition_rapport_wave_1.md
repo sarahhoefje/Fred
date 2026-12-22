@@ -2,7 +2,7 @@
 # RAPPORT
 ## INTRODUCTIE
 <div align="center">
-  <img src="../img/Storyboard.jpg height="200">
+  <img src="../img/Storyboard.png" height="400">
 </div>
 Dit storyboard toont hoe een beginnende gitarist moeilijkheden ervaart tijdens het leren gitaarspelen. In het begin lukt het niet om de juiste akkoorden te spelen en raakt de gebruiker gefrustreerd doordat hij of zij niet goed weet waar en hoe de vingers geplaatst moeten worden.
 
