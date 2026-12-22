@@ -15,7 +15,7 @@ Bij Wave 1 zijn we op zoek gegaan naar de beste manier om feedback en ondersteun
 ## ONDERZOEKSMETHODE
 Tijdens wave 1 hebben we gebruikerstesten uitgevoerd bij personen die tot onze vooropgestelde doelgroep behoren. Hierbij werden de verschillende prototypes getest om te achterhalen hoe gebruikers deze ervaren tijdens het gitaarspelen. Op basis van hun ervaringen en feedback konden we de sterke en zwakke punten van elke oplossing identificeren en bepalen met welk prototype we het best verder konden gaan.
 
-Meer informatie over de uitgevoerde testen is hier terug te vinden: [Intervieuwprotocol wave 1](Intervieuw_protocol_wave_1.md)
+Meer informatie over de uitgevoerde testen is hier terug te vinden: [Intervieuwprotocol wave 1](Definition_protocol_interviews-wave1.md)
 
 ---
 
