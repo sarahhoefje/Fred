@@ -20,6 +20,11 @@ Tijdens wave 1 hebben we gebruikerstesten uitgevoerd bij personen die tot onze v
 
 Meer informatie over de uitgevoerde testen is hier terug te vinden: [Intervieuwprotocol wave 1](Definition_protocol_interviews-wave1.md)
 
+## GITAAR LEREN KENNEN
+<img width="272" height="280" alt="gitaar_basisonderdelen" src="https://github.com/user-attachments/assets/ca31a50a-08d2-4f13-82b8-d0e7cbf82d17" />
+
+Voordat we konden beginnen aan het prototypen hebben we ons eerst verder verdiept in alle onderdelen van de gitaar.
+
 ---
 
 # WAVE 1
