@@ -49,7 +49,7 @@ Om de prototype testen vast te leggen worden ze gefilmd. Er wordt bij deze toest
 
 
 ### CONTEXTUELE VRAGEN
-Heeft u liever ledjes op de plaats waar u uw vinger moet zetten of net ernaast? (onder vakje / boven vakje / in midden van vakje /...)
+Heeft u liever ledjes op de plaats waar u uw vinger moet zetten of net ernaast? (onder fret / boven fret / in midden van vakje /...)
 Welke van de 3 oplossingen zorgt voor het meest duidelijke zicht op de ledjes?
 Heeft u bij één van de prototypes het gevoel dat u te veel over de gitaar naar voren moet hangen?
 Vindt u het raar dat er bij één oplossing (oplossing nmr3), geen oppervlak direct onder de snaren hebt?
