@@ -22,7 +22,7 @@ Meer informatie over de uitgevoerde testen is hier terug te vinden: [Intervieuwp
 
 ## GITAAR LEREN KENNEN
 <div align="center">
-  <img src="../img/gitaar_basisonderdelen.png" height="400">
+  <img src="../img/gitaar_basisonderdelen.png" height="450">
 </div>
 
 Voordat we konden beginnen aan het prototypen hebben we ons eerst verder verdiept in alle onderdelen van de gitaar.
