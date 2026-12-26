@@ -22,6 +22,9 @@ Tijdens wave 2 zijn we verdergegaan met de ledlampjes in de gitaar. Hierbij hebb
 
 Deze prototypes werden opnieuw getest bij gebruikers. Hierbij werd vooral gekeken naar waar de gebruiker zijn of haar vingers op een natuurlijke manier zou plaatsen en waar de ledlampjes het best zichtbaar waren. Meer informatie over de gebruikerstesten is hier te vinden: [protocol wave 2](../reports%20and%20protocols/Definition_protocol_interviews-wave2.md).
 
+<div align="center">
+  <img src="../img/Overzicht prototypes wave 3.png" height="300" >
+</div>
 Tijdens wave 3 hebben we al gekeken naar hoe we de interface precies zouden vormgeven, zodat we hier in de volgende fases meteen mee aan de slag konden gaan. Eerst werd er een prototype uit papier gemaakt om te bepalen welke informatie en elementen het belangrijkst waren om op de interface te plaatsen. Vervolgens werd er in Figma een presentatie van de interface gemaakt, zodat deze duidelijker was en gebruikt kon worden tijdens de gebruikerstesten. Op basis van de feedback op de presentatie werden er ten slotte drie verschillende interactieve interfaces gemaakt.
 
 Hiermee werden er dan weer telkens gebruikerstesten uitgevoerd. Meer informatie over de gebruikerstesten kan  hier u vinden: [protocol wave 3](../reports%20and%20protocols/Definition_protocol_interviews-wave3.md)

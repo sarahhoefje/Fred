@@ -149,6 +149,25 @@ Verbeterpunten:
 - Maak de vooruitgang visueel zichtbaar, bijvoorbeeld met een tijdlijn, grafiek of overzicht van behaalde niveaus.
 - Sociale functies zoals vrienden toevoegen, samen oefenen en streaks kunnen de motivatie verhogen. Maak deze functies echter optioneel, zodat gebruikers zelf kunnen bepalen of ze hun prestaties willen delen.
 
+Interface 2 was over het algemeen de favoriet bij de jongere deelnemers, terwijl interface 1 de voorkeur kreeg van de oudere gebruikers. De jongeren vonden het een meerwaarde dat de app gebruikmaakt van streaks en dat ze vrienden kunnen toevoegen. Zo kunnen ze samen met hun vrienden oefenen, elkaar uitdagen of met elkaar in competitie gaan om een hogere positie op het leaderboard te behalen. Bij de oudere gebruikers was dit enthousiasme minder aanwezig. Zij zagen niet meteen de meerwaarde van deze sociale en competitieve functies. Toch begrepen ze wel waarom deze elementen voor jongere gebruikers aantrekkelijk kunnen zijn. Dit toont aan dat het belangrijk is dat de app aangepast kan worden aan de persoonlijke voorkeuren van de gebruiker.
+
+Een gebruiker gaf bovendien aan dat ze het niet prettig vindt dat haar vrienden kunnen zien hoeveel tijd ze al geoefend heeft. Ze verwoordde dit als volgt: "Ik heb het gevoel dat mensen die niet zoveel minuten hebben van mij verwachten dat ik het supergoed kan." Dit maakt duidelijk dat sociale functies niet voor iedereen motiverend werken. Voor sommige gebruikers kunnen ze net extra druk veroorzaken. Daarom is het belangrijk dat gebruikers zelf kunnen bepalen welke informatie ze delen en welke sociale functies ze willen gebruiken.
+
+<div align="center">
+  <img src="../img/Feedback liedje interface 1.png"  >
+  <img src="../img/Feedback liedje interface 3 deel 1.png" >
+  <img src="../img/Feedback liedje interface 3 deel 2.png" >
+</div>
+
+De manier waarop de app feedback geeft, is nog niet helemaal optimaal. De feedback is momenteel onvoldoende specifiek, waardoor het voor gebruikers moeilijk blijft om te begrijpen wat ze precies verkeerd hebben gedaan en hoe ze dit kunnen verbeteren.
+
+Bij interface 1 wordt voornamelijk een percentage weergegeven dat aangeeft hoe correct de gebruiker gespeeld heeft. Hoewel dit een duidelijk algemeen beeld geeft van de speelprestatie, biedt het onvoldoende informatie om concrete fouten te verbeteren. De gebruiker weet bijvoorbeeld niet welke vinger verkeerd geplaatst was of welke snaar onbedoeld werd aangeraakt. De voorgestelde verbeterpunten zijn wel een positief element, maar de concrete uitleg over de gemaakte fouten ontbreekt nog.
+
+Bij interface 3 is er dan weer een grote hoeveelheid tekst aanwezig. Voor elke tel waarop de gebruiker een fout maakt, verschijnt een tekstje met uitleg over wat er verkeerd ging. Hoewel deze aanpak op het eerste gezicht duidelijker lijkt, zorgt de hoeveelheid informatie ervoor dat het geheel overweldigend wordt. Bovendien is het niet altijd duidelijk wat de oorzaak van de fout was. Lag er bijvoorbeeld te weinig of te veel druk op de snaar? Werd de verkeerde snaar aangeslagen? Of stonden de vingers verkeerd, waardoor andere snaren onbedoeld werden aangeraakt?
+
+De feedback richt zich momenteel voornamelijk op het tempo en de timing van de verschillende tellen. Dat is nuttige informatie, maar ze geeft geen volledig beeld van de speelprestatie. Ook andere mogelijke fouten, zoals een verkeerde vingerpositie, een onbedoeld aangeraakte snaar of een verkeerde aanslag, zouden herkend en duidelijk weergegeven moeten worden.
+
+
 ## CONCLUSIE
 Omdat elke interface nog verschillende werkpunten heeft, hebben we besloten om niet met één van de ontwerpen verder te gaan. In plaats daarvan bouwen we voort op de inzichten en feedback die we tijdens de gebruikerstesten hebben verzameld. Hierbij combineren we de sterke punten van de verschillende interfaces en houden we rekening met de verbeterpunten die naar voren kwamen. Op basis hiervan ontwikkelen we een nieuwe en verbeterde interface die beter aansluit bij de behoeften van de gebruikers en meer aandacht besteedt aan feedback, gebruiksvriendelijkheid en het leerproces.
 
