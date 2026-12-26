@@ -54,7 +54,11 @@ De nieuwe interface moet daarom een meer volwassen en aantrekkelijke uitstraling
 
 ### Drie interactieve gitaarinterfaces
 
-https://github.com/user-attachments/assets/a4722604-031d-45ad-91a1-5ebef1a63245
+
+
+https://github.com/user-attachments/assets/e09277bc-8a76-4b18-80cd-78e050d9f7b9
+
+
 
 
 
