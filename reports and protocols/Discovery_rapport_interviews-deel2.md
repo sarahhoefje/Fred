@@ -21,8 +21,8 @@ Op Grafiek 1 is een overzicht weergegeven van de verschillende antwoorden op dez
 
 *Grafiek 1: Waar hebben mensen moeite mee bij het leren gitaar spelen?*
 
-Vrijwel iedereen heeft moeite met het positioneren van de vingers op de juiste snaar of frets. De drukkracht van de vingers op de snaar heeft hierbij een belangrijke rol. De vingers zijn bij vele niet zo soepel, en moeilijk te controleren. Om dan nog een harde drukkracht uit te oefenen met een vinger die een moeilijke houding aan heeft, is een uitdaging.<br>
-Zoals net vermeld, is het moeilijk te controleren hoe je je vingers positioneert op de frets. Daarom is het ook moeilijk te weten waar je vingers staan zonder te kijken. Bij het oefenen wordt er veel tijd hieraan besteed, omdat je telkens naar je hand moet kijken en je vingers juist positioneren. Door het kijken naar je hand tijdens het oefenen, is de houding die ze aannemen niet meer comfortabel.<br>
+Vrijwel iedereen heeft moeite met het positioneren van de vingers op de juiste snaar. De drukkracht van de vingers op de snaar heeft hierbij een belangrijke rol. De vingers zijn bij vele niet zo soepel, en moeilijk te controleren. Om dan nog een harde drukkracht uit te oefenen met een vinger die een moeilijke houding aan heeft, is een uitdaging.<br>
+Zoals net vermeld, is het moeilijk te controleren hoe je je vingers positioneert op de snaren. Daarom is het ook moeilijk te weten waar je vingers staan zonder te kijken. Bij het oefenen wordt er veel tijd hieraan besteed, omdat je telkens naar je hand moet kijken en je vingers juist positioneren. Door het kijken naar je hand tijdens het oefenen, is de houding die ze aannemen niet meer comfortabel.<br>
 Bij het aanleren van een nieuw liedje, vinden velen het te snel gaan. Het pauzeren en terugspoelen van een liedje tijdens het oefenen is zeer vervelend, omdat beide handen nodig zijn om gitaar te spelen.
 
 ### 2. Hoe leren ze momenteel gitaarspelen?

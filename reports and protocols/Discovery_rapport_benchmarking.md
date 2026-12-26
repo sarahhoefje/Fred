@@ -3,7 +3,7 @@
 ## 1. Probleem: moeite met onthouden van akkoorden of noten<br>
 ### Begeleiding van spelen door licht<br>
 **Fret Zealot LED**<br>
-De kabel tussen batterij en ledjes slijt snel bij spelen en zit een beetje in de weg bij de lage E-snaar op de eerste fret. De bespeelbaarheid van de toetsen zelf wordt niet al te negatief beïnvloed door de ledjes. Bij het er afnemen gaan de ledjes wel kapot of de lijm plakt niet meer. Het product heeft een bijhorende app die verbonden is met de leds door bluetooth.<br>
+De kabel tussen batterij en ledjes slijt snel bij spelen en zit een beetje in de weg bij de lage E-snaar op het eerste vakje. De bespeelbaarheid van de toetsen zelf wordt niet al te negatief beïnvloed door de ledjes. Bij het er afnemen gaan de ledjes wel kapot of de lijm plakt niet meer. Het product heeft een bijhorende app die verbonden is met de leds door bluetooth.<br>
 Het is een handige oplossing om akkoorden/noten in te oefenen, zeker voor visuele leerlingen. Het grote nadeel is dat de kwaliteit niet geweldig is voor die prijs, en het niet afneembaar is.
 
 **LiteJam**<br>
