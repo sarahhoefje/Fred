@@ -4,21 +4,25 @@
 
 ## Discovery
 
-* Literatuuronderzoek (N=x)
+* Benchmarkonderzoek (N=13)
   * [Protocol](url)
   * [Rapport](url)
     
-* Interviews (N=x)
+* Gebruikersinterviews (N=14)
   * [Protocol](url)
   * [Rapport](url)
     
 ## Definition
 
-* User testing wave 1 (N=x)
+* User testing wave 1 (N=4)
   * [Protocol](url)
   * [Rapport](url)
     
-* User testing wave 2 (N=x)
+* User testing wave 2 (N=4)
+  * [Protocol](url)
+  * [Rapport](url)
+
+* User testing wave 3 (N=5)
   * [Protocol](url)
   * [Rapport](url)
 
