@@ -18,7 +18,7 @@ Er worden een aantal praktische vragen gesteld over het ontwerp. De 3 oplossinge
 
 ## RESPONDENTEN
 
-De respondenten van dit onderzoek zijn personen die gitaar willen leren. 
+De respondenten (N=5) van dit onderzoek zijn personen die gitaar willen leren. 
 | | | |
 | :--- | :--- | :--- |
 | **pseudonym** | **Interview datum** | **Interview locatie** |
@@ -26,6 +26,7 @@ De respondenten van dit onderzoek zijn personen die gitaar willen leren.
 | student 2 - bassist | 10-12-26 | school |
 | student 3 - geen gitarist | 10-12-26 | School |
 | student 4 - muziek ervaring maar geen gitaar| 10-12-26 | School |
+| volwassene - gitarist | 19-12-26 | thuis |
 
 ---
 
