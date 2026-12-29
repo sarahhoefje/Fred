@@ -34,6 +34,6 @@ Maak gebruik van bronverwijzingen bij claims die je maakt (vb. een stelling als 
 8. [Kritische reflectie](./docs/reflectie.md)
 9. [Noot inzake het gebruik van AI](./docs/ai.md)
 10. [Bijlagen](./docs/bijlagen.md)
-11. [Licentie](/docs/licentie.md)
+11. [Licentie](./docs/licentie.md)
 
  [^1]: Thomas, T., & Ritter, A. (2022). Wandering & sundowning in dementia. _Practical Neurology, 21_(3), 36–44.
