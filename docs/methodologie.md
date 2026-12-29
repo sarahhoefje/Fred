@@ -2,7 +2,7 @@
 # Methodologie
 <div align="center">
   <img src="../img/Methodologie.jpg" width="450">
-  <img src="../img/Methodologie_prototypes.jpg" width="450">
+  <img src="../img/Methodologie_prototypes2.jpg" width="450">
 </div>
 
 
