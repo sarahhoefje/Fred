@@ -3,7 +3,7 @@
 ## PROJECT INFORMATIE
 
 **Projectnaam:**  Fred - Project Gebruiksgericht Ontwerpen
-Voor het vak projectgebruiksgericht ontwerpen wordt er een slim product ontworpen dat het leerproces verbeterd van gitaarspelen. We hopen een product te maken dat mensen aanstuurd te willen leren gitaar spelen en de drang naar levenslang leren verhoogt. Deze interviews worden afgenomen om te weten te komen wat de aangenaamste manier is om dit te behalen voor de leerling.
+Voor het vak projectgebruiksgericht ontwerpen wordt er een slim product ontworpen dat het leerproces verbeterd van gitaarspelen. We hopen een product te maken dat mensen aanstuurt te willen leren gitaar spelen en de drang naar levenslang leren verhoogt. Deze interviews worden afgenomen om te weten te komen wat de aangenaamste manier is om dit te behalen voor de leerling.
  
 
 **Intervieuwers:**  Julia Thijssen, Sarah Verhoeven, Evy Joos - studenten Industrieel Ontwerpen Ugent
@@ -17,10 +17,10 @@ In wave 1 zijn we op zoek gegaan naar systemen om feedback en ondersteuning te g
    
 2. Een add-on. Een hulpstuk dat op-en-af de gitaar gezet kan worden. De add-on komt onder de snaren te liggen. De feedback kan worden gegenereerd op basis van druksensoren in de add-on. De feedback en ondersteuning kan worden meegegeven aan de hand van licht. 
   
-3. Leds in de gitaar. Visuele ondersteuning van waar de vingers moeten staan om een bepaald akkoord te spelen. 
+3. Leds in de gitaar. Dienen voor visuele ondersteuning van waar de vingers moeten staan om een bepaald akkoord te spelen. Ook feedback zou hiermee mee gegeven kunnen worden.
 
-We lieten de respondenten de 3 prototypes testen en over elks feedback te generen. 
-De interviews worden gefilmd en de feedback wordt genoteerd. De interviews duren maximaal 10 minuten.
+We lieten de respondenten de 3 prototypes testen en over elks feedback te generen. De feedback zal vooral in de vorm zijn van voor- en nadelen.
+In de interviews worden foto's en video's gemaakt en de feedback wordt genoteerd. De interviews duren maximaal 10 minuten.
 
 ---
 
@@ -43,14 +43,19 @@ De respondenten van dit onderzoek zijn personen die gitaar willen leren.
 ---
 
 ## DISCUSSIEGIDS
-De systemen worden apart getest en beoordeeld. De feedback zal vooral in de vorm zijn van voor- en nadelen.
+- Introductie
+- Test 1: MAnus-gloves
+- Test 2: Add-on
+- Test 3: Leds in de gitaar
+- Wrap-up
+ 
 
 ### INTRODUCTIE
 Alvast bedankt voor je deelname aan het interview / prototype test.
 
-Voor het vak projectgebruiksgericht ontwerpen wordt er een slim product ontworpen dat het leerproces verbeterd van gitaarspelen. We hopen een product te maken dat mensen aanstuurd te willen leren gitaar spelen en de drang naar levenslang leren verhoogt. Deze interviews worden afgenomen om te weten te komen wat de aangenaamste manier is om dit te behalen voor de leerling.
+Voor het vak projectgebruiksgericht ontwerpen wordt er een slim product ontworpen dat het leerproces verbeterd van gitaarspelen. We hopen een product te maken dat mensen aanstuurt te willen leren gitaar spelen en de drang naar levenslang leren verhoogt. Deze interviews worden afgenomen om te weten te komen wat de aangenaamste manier is om dit te behalen voor de leerling.
 
-In dit interview zijn we vooral gericht op het testen van de beste methode om ledjes te integreren, ter visuele ondersteuning. We hebben 3 aparte methoden geprototyped. We gaan ze alle 3 één voor één laten testen, en een paar vragen stellen over uw feedback.
+In dit interview zijn we vooral gericht op het testen van de beste methode om feedback en ondersteuning te bieden tijdens het gitaarspelen. We hebben 3 aparte methoden geprototyped. We gaan ze alle 3 één voor één laten testen, en een paar vragen stellen over uw feedback. Uiteraard zijn de opties om feedback en ondersteuning te bieden niet gelimiteerd tot deze 3 prototypes. U mag dus ook een totaal nieuw idee aanlichten.
 Om de prototype testen vast te leggen worden ze gefilmd. Er wordt bij deze toestemming gevraagd of dat mag? In geen van de video's wordt het gezicht gefilmd, maar enkel de interactie met het prototype.
 
 
@@ -70,7 +75,7 @@ Om de prototype testen vast te leggen worden ze gefilmd. Er wordt bij deze toest
  **Test 3: Leds in de gitaar**
   Is het duidelijk/onduidelijk waar de vingers gezet moeten worden?
   Zijn de leds goed zichtbaar?
-  Denk je dat het tijdens het spelen van een liedje nogsteeds duidelijk is?
+  Denk je dat het tijdens het spelen van een liedje duidelijk is op deze manier?
   
 ---
 
