@@ -2,9 +2,25 @@
 # Methodologie
 <div align="center">
   <img src="../img/Methodologie.jpg" width="450">
-  <img src="../img/Methodologie_prototypes2.jpg" width="450">
+  <img src="../img/Methodologie_prototypes2.jpg" width="500">
 </div>
 
+## Discovery
+De discovery-fase werd uitgevoerd van september tot de pitch eind oktober.
+### User research
+Er werden interviews gedaan om de problemen bij de gebruiker in kaart te brengen en dieper inzicht verkrijgen in wat gitaristen moeilijk vinden, om belangen om te zetten in eisen. De eerste interviews verliepen met jongeren die intersse hebben in een instrument te leren (n=10), daarna met echte gitaristen (n=4).
+
+### Benchmarking
+Om belangrijke eisen realiseren die het product moet hebben, werd gekeken naar voor- en nadelen van bestaande oplossingen. Er werden 13 benchmarks bekeken, waaronder akkoord-oefenhulpmiddelen, midi-gitaren voor feedbackgeneratie, metronomen, gitaarapps en games.
+
+## Definition
+### Wave 1
+
+
+### Wave 2
+
+
+### Wave 3
 
 
 
