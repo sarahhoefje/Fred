@@ -1,5 +1,13 @@
 [← Terug naar hoofdpagina](../README.md)
 # Methodologie
+<div align="center">
+  <img src="../img/Methodologie.jpg" width="400">
+  <img src="../img/Methodologie.jpg" width="400">
+</div>
+
+
+
+
 Max 400 woorden.   
 Beschrijf je methodologie (voor sem 1, enkel SEM1, zie les methodologie).    
    
