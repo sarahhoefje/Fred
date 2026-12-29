@@ -33,7 +33,7 @@ Voordat we konden beginnen aan het prototypen hebben we ons eerst verder verdiep
 
 ## IDEEGENERATIE
 
-Tijdens Wave 1 hebben we verschillende ideeën bedacht om feedback en ondersteuning te bieden tijdens het gitaarspelen. Hiervoor hebben we ons vooral gefocused op hoe we ervoor kunnen zorgen dat je tijdens het spelen beter weet waar je je vingers moet plaatsen en je ze moet plaatsen. Hiervoor werden er meerdere ideeen bedacht. Uit die ideeen hebben we er 3 gekozen om mee verder te gaan. We hebben ervoor gekozen om leds in de nek van de gitaar te steken zodat je kan zie waar je vinger geplaatst moeten worden. Voor het volgende idee hebben we het zelfde systeem maar dan in een add-on. Voor het derde idee hebben we een handschoen die je vingerpositie an opmeten tijdens het spelen van gitaar en zo specifieke feedback kan genereeren tijdens het spelen van gitaar. 
+Tijdens Wave 1 hebben we verschillende ideeën bedacht om feedback en ondersteuning te bieden tijdens het gitaarspelen. Hiervoor hebben we ons vooral gefocust op hoe we ervoor kunnen zorgen dat je tijdens het spelen beter weet waar je je vingers moet plaatsen en je ze moet plaatsen. Hiervoor werden er meerdere ideeen bedacht. Uit die ideeën hebben we er 3 gekozen om mee verder te gaan. We hebben ervoor gekozen om leds in de hals van de gitaar te steken zodat je kan zien waar je vinger geplaatst moeten worden. Voor het volgende idee hebben we het zelfde systeem maar dan in een add-on. Voor het derde idee hebben we een handschoen die je vingerpositie kan opmeten tijdens het spelen van gitaar en zo specifieke feedback kan genereeren tijdens het spelen van gitaar. 
 
 <div align="center">
   <img src="../img/Schets add-on.jpg" height="200">
@@ -46,15 +46,15 @@ Tijdens Wave 1 hebben we verschillende ideeën bedacht om feedback en ondersteun
   <img src="../img/Test WAVE 1_leds.jpeg" height="200">
   <img src="../img/Test WAVE 1_leds2.jpeg" height="200">
 </div>
-Het belangrijkste om te testen met deze prototypes was de zichtbaarheid. 
-Tijdens de testen werd er aangegeven dat de ledjes duidelijk te zien zijn als je de gitaar schuin houdt. De testen werden gedaan met personen die weinig tot geen gitaar ervaring hebben. Hierdoor konden we de mening krijgen van de personen die ook dit product zullen gebruiken. Hoewel het goed is dat ze de ledjes kunnen zien, hangt het af van hoe de gitaar wordt vastgehouden. Een beginner gaat de gitaar schuiner vasthouden zodat er beter zicht is over de nek, aangezien je op dat moment nog niet zo goed "op gevoel" kunt spelen. Dus in dit geval zijn de leds zeker zichtbaar.
+Het belangrijkste om te testen met deze prototypes was of ledjes aangenaam zijn en een meerwaarde bieden, zonder onoverzichtelijk over te komen. Daarnaast werd er ook gekeken naar de zichtbaarheid. <br>
+Tijdens de testen werd er aangegeven dat de ledjes duidelijk te zien zijn als je de gitaar schuin houdt. De testen werden gedaan met personen die weinig tot geen gitaar ervaring hebben. Hierdoor konden we de mening krijgen van de personen die ook dit product zullen gebruiken. Hoewel het goed is dat ze de ledjes kunnen zien, hangt het af van hoe de gitaar wordt vastgehouden. Een beginner gaat de gitaar schuiner vasthouden zodat er beter zicht is over de hals, aangezien je op dat moment nog niet zo goed "op gevoel" kunt spelen. Dus in dit geval zijn de leds zeker zichtbaar.
 
 Hierbij is ook de felheid van de ledjes belangrijk. Wanneer het te felle ledjes waren werd er gezegd dat ze hoofdpijn zouden krijgen moesten ze hier lang naar moeten kijken. Maar wanneer er dan minder felle ledjes gebruikt werden werd er gezegd dat ze niet alle kleuren ledjes even goed kunnen zien.
 
 Bij het testen van de leds werd er door een persoon aangehaald op welke manier de leds gebruikt zullen worden in de gitaar. 
-"Worden de leds enkel ter ondersteuning (dus dat er aangeduid wordt waar je je vinger moet zetten) gebruikt of ook om feedback mee te geven tijdens het spelen?"
-Methode 1: Elke vinger wordt toegewezen aan een bepaalde kleur. Als de led die kleur brandt, moet de vinger op die plaats worden gezet.
-Methode 2: Elke led waar een vinger op gezet moet worden, brandt een bepaalde kleur (bijvoorbeeld blauw). Dan wordt er gespeeld. Na het spelen branden de leds groen als de vinger op de led stond en rood als er geen vinger op de led stond. Op deze manier wordt er directe feedback gegeven op een visuele manier.
+"Worden de leds enkel ter ondersteuning (dus dat er aangeduid wordt waar je je vinger moet zetten) gebruikt of ook om feedback mee te geven tijdens het spelen?"<br>
+Methode 1: Elke vinger wordt toegewezen aan een bepaalde kleur. Als de led die kleur brandt, moet de vinger op die plaats worden gezet.<br>
+Methode 2: Elke led waar een vinger op gezet moet worden, brandt een bepaalde kleur (bijvoorbeeld blauw). Dan wordt er gespeeld. Na het spelen branden de leds groen als de vinger op de led stond en rood als er geen vinger op de led stond. Op deze manier wordt er directe feedback gegeven op een visuele manier.<br>
 In latere testen wordt verder onderzocht wat de beste oplossing is.
 
 ### 2. Add-on
@@ -81,9 +81,9 @@ Ook kan het idee van een handschoen aangepast worden naargelang ons project. Er 
   <img src="../img/Manus gloves gebruiker.jpg" height="200">
   <img src="../img/Manus gloves data.png" height="200">
 </div>
-Dit zijn we gaan testen bij de gebruikers. Het bleek uiteindelijk toch geen goede oplossing te zijn door een aantal redenen:
-Doordat de sensoren op de zijkant van de vingertoppen (ongeveer op de nagel) zitten wordt het lastig om gitaar te spelen. Hierdoor wordt makkelijk een foute snaar aangeraakt, wat niet gewenst is. Doordat de sensor op de vingertoppen zit wordt ook het zicht belemmerd. Hierdoor zie je minder of je vinger op de juiste plaats staat.
-Het gevoel van een handschoen aanhebben was ook niet aangenaam vonden vele. De directe verbinding tussen de vingers en snaren wordt wegenomen. Een paar zagen dit als een nadeel; de stof voelt niet fijn aan om mee te spelen. Daarnaast zal de stof ook zeer snel ervan slijten. Het is onhandig om met veel sensoren op je hand te moeten gitaar spelen. Niet enkel door het extra gewicht, maar ook omdat je niet tussendoor je bladmuziek (of iets in de app of dergelijke) makkelijk kan veranderen. Je kunt moeilijker iets tussendoor doen tijdens het gitaar spelen waar je 2 handen voor nodig hebt. Het idee van een handschoen aan te hoeven doen, lijkt vervelend als je snel even gitaar wilt spelen. 
+Dit zijn we gaan testen bij de gebruikers. Het bleek uiteindelijk toch geen goede oplossing te zijn door een aantal redenen:<br>
+Doordat de sensoren op de zijkant van de vingertoppen (ongeveer op de nagel) zitten wordt het lastig om gitaar te spelen. Hierdoor wordt makkelijk een foute snaar aangeraakt, wat niet gewenst is. Doordat de sensor op de vingertoppen zit wordt ook het zicht belemmerd. Hierdoor zie je minder of je vinger op de juiste plaats staat.<br>
+Het gevoel van een handschoen aanhebben was ook niet aangenaam vonden vele. De directe verbinding tussen de vingers en snaren wordt wegenomen. Een paar zagen dit als een nadeel; de stof voelt niet fijn aan om mee te spelen. Daarnaast zal de stof ook zeer snel slijten ervan. Het is onhandig om met veel sensoren op je hand te moeten gitaar spelen. Niet enkel door het extra gewicht, maar ook omdat je niet tussendoor je bladmuziek (of iets in de app of dergelijke) makkelijk kan veranderen. Je kunt moeilijker iets tussendoor doen tijdens het gitaar spelen waar je 2 handen voor nodig hebt. Het idee van een handschoen aan te hoeven doen, lijkt vervelend als je snel even gitaar wilt spelen.<br>
 Ook is het vervelend dat de batterijduur relatief kort is. Je kan nammelijk maar 30 minuten spelen zonder dat de handschoenen opgeladen moeten worden. Wat wel kan is verder spelen terwijl dat de handschoenen aan het opladen zijn maar dat is ook onhandig aangezien er dan kabel in de weg zit waardoor je minder bewegingsvrijheid hebt. 
 
 # CONCLUSIE
