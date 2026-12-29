@@ -3,7 +3,7 @@
 ## PROJECT INFORMATIE
 
 **Projectnaam:**  Fred - Project Gebruiksgericht Ontwerpen
-Voor het vak projectgebruiksgericht ontwerpen wordt er een slim product ontworpen dat het leerproces verbeterd van gitaarspelen. We hopen een product te maken dat mensen aanstuurd te willen leren gitaar spelen en de drang naar levenslang leren verhoogt. Deze interviews worden afgenomen om te weten te komen wat de aangenaamste manier is om dit te behalen voor de leerling.
+Voor het vak projectgebruiksgericht ontwerpen wordt er een slim product ontworpen dat het leerproces verbeterd van gitaarspelen. We hopen een product te maken dat mensen aanstuurt te willen leren gitaar spelen en de drang naar levenslang leren verhoogt. Deze interviews worden afgenomen om te weten te komen wat de aangenaamste manier is om dit te behalen voor de leerling.
  
 
 **Intervieuwers:**  Julia Thijssen, Sarah Verhoeven, Evy Joos - studenten Industrieel Ontwerpen Ugent
@@ -11,10 +11,10 @@ Voor het vak projectgebruiksgericht ontwerpen wordt er een slim product ontworpe
 ---
 
 ## DOELSTELLING EN KADERING
-In de discovery-fase en uit wave 1 was besloten om ledjes te verwerken in de gitaar voor visuele ondersteuning van de vingerpositioneering. Om dat concreter te maken wordt er onderzocht wat de beste manier is om de ledjes te verwerken. Er wordt hierbij vooral gericht op zichtbaarheid vanaf het perspectief van de speler. Er werden 3 methoden bedacht, zodat de respondenten makkelijker een bepaald oordeel of keuze kunnen vergelijken.
+In de discovery-fase en uit wave 1 was besloten om ledjes te verwerken in de gitaar voor visuele ondersteuning van de vingerpositioneering. Om dat concreter te maken wordt er onderzocht wat de beste manier is om de ledjes te verwerken. Er wordt hierbij vooral gericht op zichtbaarheid vanaf het perspectief van de speler. Er werden 3 variaties bedacht, zodat de respondenten makkelijker een bepaald oordeel of keuze kunnen vergelijken.
 
 We lieten de respondenten de 3 prototypes testen en over elks feedback te generen. 
-De interviews worden gefilmd en de feedback wordt genoteerd. De interviews duren maximaal 10 minuten.
+Er worden foto's en video's gemaakt in de interviews en de feedback wordt genoteerd. De interviews duren maximaal 10 minuten.
 
 ---
 
@@ -42,9 +42,9 @@ Er worden een aantal praktische vragen gesteld over het ontwerp. De 3 oplossinge
 ### INTRODUCTIE
 Alvast bedankt voor je deelname aan het interview / prototype test.
 
-Voor het vak projectgebruiksgericht ontwerpen wordt er een slim product ontworpen dat het leerproces verbeterd van gitaarspelen. We hopen een product te maken dat mensen aanstuurd te willen leren gitaar spelen en de drang naar levenslang leren verhoogt. Deze interviews worden afgenomen om te weten te komen wat de aangenaamste manier is om dit te behalen voor de leerling.
+Voor het vak projectgebruiksgericht ontwerpen wordt er een slim product ontworpen dat het leerproces verbeterd van gitaarspelen. We hopen een product te maken dat mensen aanstuurt te willen leren gitaar spelen en de drang naar levenslang leren verhoogt. Deze interviews worden afgenomen om te weten te komen wat de aangenaamste manier is om dit te behalen voor de leerling.
 
-In dit interview zijn we vooral gericht op het testen van de beste methode om ledjes te integreren, ter visuele ondersteuning. We hebben 3 aparte methoden geprototyped. We gaan ze alle 3 één voor één laten testen, en een paar vragen stellen over uw feedback.
+In dit interview zijn we vooral gericht op het testen van de beste methode om ledjes te integreren, ter visuele ondersteuning. We hebben 3 variaties geprototyped. We gaan ze alle 3 één voor één laten testen, en een paar vragen stellen over uw feedback.
 Om de prototype testen vast te leggen worden ze gefilmd. Er wordt bij deze toestemming gevraagd of dat mag? In geen van de video's wordt het gezicht gefilmd, maar enkel de interactie met het prototype.
 
 
