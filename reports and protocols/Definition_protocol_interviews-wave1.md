@@ -79,9 +79,4 @@ Om de prototype testen vast te leggen worden ze gefilmd. Er wordt bij deze toest
   
 ---
 
-## BRONNEN
-
-
-
-- 
 
