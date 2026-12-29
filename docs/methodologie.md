@@ -1,8 +1,8 @@
 [← Terug naar hoofdpagina](../README.md)
 # Methodologie
 <div align="center">
-  <img src="../img/Methodologie.jpg" width="400">
-  <img src="../img/Methodologie.jpg" width="400">
+  <img src="../img/Methodologie.jpg" width="450">
+  <img src="../img/Methodologie_prototypes.jpg" width="450">
 </div>
 
 
