@@ -8,16 +8,16 @@
 ## Discovery
 De discovery-fase werd uitgevoerd van september tot de pitch eind oktober.
 ### User research
-Er werden interviews gedaan om de problemen bij de gebruiker in kaart te brengen en dieper inzicht verkrijgen in wat gitaristen moeilijk vinden, om belangen om te zetten in eisen. De eerste interviews verliepen met jongeren die intersse hebben in een instrument te leren (N=10), daarna met echte gitaristen (N=4).
+Er werden interviews gedaan om de problemen bij de gebruiker in kaart te brengen en dieper inzicht verkrijgen in wat gitaristen moeilijk vinden, om belangen om te zetten in eisen. De eerste interviews verliepen met jongeren die interesse hebben in een instrument te leren (N=10), daarna met echte gitaristen (N=4).
 
 ### Benchmarking
 Om belangrijke eisen realiseren die het product moet hebben, werd gekeken naar voor- en nadelen van bestaande oplossingen. Er werden 13 benchmarks bekeken, waaronder akkoord-oefenhulpmiddelen, midi-gitaren voor feedbackgeneratie, metronomen, gitaarapps en games.
 
---
+---
 
 ## Definition
 ### Wave 1
-Er werd onderzocht wat de beste methode is voor ondersteuning of om feedback te genereren. Dit werd getest door 3 versschillende oplossingen: de Manus-Gloves om feedback te genereren of een add-on en leds in de gitaar om visuele ondersteuning te bieden tijdens het spelen.
+Er werd onderzocht wat de beste methode is voor ondersteuning of om feedback te genereren. Dit werd getest door 3 verschillende oplossingen: de Manus-Gloves om feedback te genereren of een add-on en leds in de gitaar om visuele ondersteuning te bieden tijdens het spelen.
 
 ### Wave 2
 Ter opvolging van wave 1 hebben we verder getest op de leds in de gitaarhals. Er werden 3 variaten gemaakt van mogelijkheden om de zichtbaarheid van de leds te verbeteren. 
