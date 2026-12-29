@@ -3,10 +3,10 @@
 Tijdens wave 3 lag de focus op het ontwerp en de vormgeving van de interface. We begonnen met een eenvoudige papieren versie, die we op basis van de feedback uit de gebruikerstesten stap voor stap verder hebben uitgewerkt. Dit leidde uiteindelijk tot drie verschillende interactieve interfaces. Hierbij onderzochten we vooral welke elementen en functionaliteiten gebruikers belangrijk vinden en waar ze belang aan hechten bij het gebruik van een interface.
 
 ## ONDERZOEKSVRAAG
-Bij **Wave 3** werden interfaces van de app getest. Er zijn een paar verschillende versies met Figma gemaakt en door gebruikers getest. Er werd de onderzoeksvraag gestelt: "Hoe brengen we de functies die de app moet kunnen over op een duidelijke manier?"
+Bij wave 3 werden interfaces van de app getest. Er zijn een paar verschillende versies met Figma gemaakt en door gebruikers getest. Er werd de onderzoeksvraag gestelt: "Hoe brengen we de functies die de app moet kunnen over op een duidelijke manier?"
 
 ## ONDERZOEKSMETHODE
-Tijdens wave 3 hebben we opnieuw gebruikerstesten uitgevoerd bij personen die tot onze vooropgestelde doelgroep behoren. Hierbij werden de verschillende interactieve interfaces getest om te achterhalen hoe gebruikers de structuur, vormgeving en functionaliteiten ervaren. Op basis van hun ervaringen en feedback konden we de sterke en zwakke punten van elke interface identificeren en bepalen welke elementen we konden meenemen naar het uiteindelijke ontwerp.
+Er zijn opnieuw gebruikerstesten uitgevoerd bij personen die tot onze vooropgestelde doelgroep behoren. Hierbij werden de verschillende interactieve interfaces getest om te achterhalen hoe gebruikers de structuur, vormgeving en functionaliteiten ervaren. Op basis van hun ervaringen en feedback konden we de sterke en zwakke punten van elke interface identificeren en bepalen welke elementen we konden meenemen naar het uiteindelijke ontwerp.
 
 Meer informatie over de uitgevoerde testen is hier terug te vinden: [Intervieuwprotocol wave 3](Definition_protocol_interviews-wave3.md)
 
@@ -17,7 +17,7 @@ Meer informatie over de uitgevoerde testen is hier terug te vinden: [Intervieuwp
   <img src="../img/papier app p4.jpg" height="200" width="300">
   <img src="../img/papier app p5.jpg" height="200" width="300">
 </div>
-Voor de interface was het belangrijkste doel om feedback te kunnen genereeren. Hierbij was het belangrijk dat je duidelijk kunt zien of je een fout akkoord aan het spelen bent of niet. 
+Voor de interface was het belangrijkste doel om feedback te kunnen genereren. Hierbij was het belangrijk dat je duidelijk kunt zien of je een fout akkoord aan het spelen bent of niet. 
 
 ## EERSTE INTERFACE
 <div align="center">
@@ -29,23 +29,23 @@ Voor de interface was het belangrijkste doel om feedback te kunnen genereeren. H
   <img src="../img/Interface 1 p6.png" height="200" width="300">
 </div>
 
-Tijdens de gebruikerstesten werd de eerste versie van de interface over het algemeen niet positief ervaren. Vooral het gebrek aan focus op feedback en de onduidelijke structuur van de interface kwamen sterk naar voren.
+Tijdens de gebruikerstesten werd de eerste versie van de interface over het algemeen niet positief ervaren. Vooral het gebrek aan focus op feedback en de onduidelijke structuur van de interface kwamen sterk naar voren.<br>
 Gebruikers vonden het niet duidelijk welke acties ze konden ondernemen wanneer ze zich op het startscherm bevonden. De interface werd eerder omschreven als een zwak navigatiescherm dan als een nuttige functie. Wanneer de app wordt geopend, krijgen gebruikers bovendien niet het gevoel dat ze daadwerkelijk gitaar leren spelen maar eerder gewoon liedjes kunnen spelen.
 Een aspect dat wel positief werd onthaald, is het bijhouden van de scores en de vooruitgang. Hierdoor kunnen gebruikers opvolgen hoe ver ze staan in hun leerproces. Dit kan vooral een meerwaarde zijn voor competitief ingestelde gebruikers die zichzelf willen uitdagen of met anderen willen vergelijken. Hoewel deze functie niet voor iedereen noodzakelijk is, kan ze voor een bepaalde gebruikers motiverend werken. De functie 'Meet Your Jam Buddy' werd daarentegen eerder als nutteloos ervaren. 
 Ook de gebruikte teksten en titels kregen kritiek. De motiverende quotes werden als betuttelend en kinderachtig beschouwd.
-Daarnaast kwamen er vragen naar boven over de manier waarop de app het niveau van een gebruiker bepaalt. Het is belangrijk dat de interface zich aanpast aan verschillende ervaringsniveaus, zodat zowel beginners als gevorderde gitaristen de app op een relevante manier kunnen gebruiken.
+Daarnaast kwamen er vragen naar boven over de manier waarop de app het niveau van een gebruiker bepaalt. Het is belangrijk dat de interface zich aanpast aan verschillende ervaringsniveaus, zodat zowel beginners als gevorderde gitaristen de app op een relevante manier kunnen gebruiken.<br>
 Ook de werking van de verschillende interacties was onvoldoende duidelijk. Gebruikers konden niet alle mogelijke interacties goed doorlopen en hadden vragen over de gevolgen van hun acties. Zo was het bijvoorbeeld niet duidelijk welke feedback ze krijgen wanneer ze een nummer fout spelen en wat er gebeurt wanneer ze het juist spelen.
 
 Op basis van de feedback uit de gebruikerstesten kwamen verschillende verbeterpunten naar boven:
 
-- **Personalisatie op basis van niveau:** De interface moet zich aanpassen aan het niveau en de voorkennis van de gebruiker. Er moet bijvoorbeeld een onderscheid zijn tussen gebruikers die al noten en akkoorden kennen en gebruikers die hier nog mee moeten leren werken.
-- **Meer focus op feedback:** De app moet gerichte feedback geven tijdens en na het spelen van een nummer. Gebruikers moeten duidelijk begrijpen wat goed gaat en waar ze nog aan moeten werken.
-- **Duidelijkere opvolging van vooruitgang:** Het moet eenvoudiger zijn om de eigen vooruitgang en evolutie te bekijken.
-- **Moeilijkheidsgraad bij liedjes:** Liedjes moeten een duidelijke moeilijkheidsgraad krijgen. Daarnaast zou een filter handig zijn waarmee gebruikers nummers kunnen selecteren op basis van de akkoorden die ze al beheersen.
-- **Leren lezen van tabs en akkoorden:** De app moet gebruikers ondersteunen bij het leren lezen en begrijpen van gitaartabs en akkoorden.
-- **Aanpasbare afspeelsnelheid:** Het moet mogelijk zijn om liedjes trager af te spelen, afhankelijk van het niveau en het tempo van de gebruiker.
-- **Gepersonaliseerde oefeningen:** Op basis van de feedback na het spelen van een nummer moet de app relevante oefeningen voorstellen. Wanneer een gebruiker bijvoorbeeld een nummer te traag speelt, kan de app een oefening voorstellen om de speelsnelheid te verbeteren.
-- **Duidelijkere bladmuziek:** De noten, akkoorden en andere muzikale informatie moeten visueel duidelijker worden weergegeven.
+- **Personalisatie op basis van niveau:** de interface moet zich aanpassen aan het niveau en de voorkennis van de gebruiker. Er moet bijvoorbeeld een onderscheid zijn tussen gebruikers die al noten en akkoorden kennen en gebruikers die hier nog mee moeten leren werken.
+- **Meer focus op feedback:** de app moet gerichte feedback geven tijdens en na het spelen van een nummer. Gebruikers moeten duidelijk begrijpen wat goed gaat en waar ze nog aan moeten werken.
+- **Duidelijkere opvolging van vooruitgang:** het moet eenvoudiger zijn om de eigen vooruitgang en evolutie te bekijken.
+- **Moeilijkheidsgraad bij liedjes:** liedjes moeten een duidelijke moeilijkheidsgraad krijgen. Daarnaast zou een filter handig zijn waarmee gebruikers nummers kunnen selecteren op basis van de akkoorden die ze al beheersen.
+- **Leren lezen van tabs en akkoorden:** de app moet gebruikers ondersteunen bij het leren lezen en begrijpen van gitaartabs en akkoorden.
+- **Aanpasbare afspeelsnelheid:** het moet mogelijk zijn om liedjes trager af te spelen, afhankelijk van het niveau en het tempo van de gebruiker.
+- **Gepersonaliseerde oefeningen:** op basis van de feedback na het spelen van een nummer moet de app relevante oefeningen voorstellen. Wanneer een gebruiker bijvoorbeeld een nummer te traag speelt, kan de app een oefening voorstellen om de speelsnelheid te verbeteren of extra oefeningen op akkoordwisselingen.
+- **Duidelijkere bladmuziek:** de noten, akkoorden en andere muzikale informatie moeten visueel duidelijker worden weergegeven.
 
 Ook de visuele stijl van de eerste interface werd niet positief onthaald. Verschillende gebruikers vonden de vormgeving eerder kinderachtig. De stijl sluit daardoor onvoldoende aan bij de verwachtingen van gebruikers die op een meer volwassen en professionele manier gitaar willen leren spelen.
 De nieuwe interface moet daarom een meer volwassen en aantrekkelijke uitstraling krijgen, waarbij gebruiksvriendelijkheid en duidelijkheid centraal staan.
@@ -86,11 +86,11 @@ Bij het ontwerpen van deze interfaces ligt de nadruk voornamelijk op het feedbac
 
 Er werden drie verschillende interactieve interfaces ontwikkeld, die elk een andere focus hebben.
 
-De eerste interface richt zich op feedback en houdt geen rekening met het sociale aspect van gitaarspelen. Hierdoor kan de gebruiker zich volledig concentreren op het eigen leerproces. De interface legt dan ook sterk de nadruk op het oefenen van akkoorden en het uitvoeren van verschillende oefeningen.
+De **eerste interface** richt zich op feedback en houdt geen rekening met het sociale aspect van gitaarspelen. Hierdoor kan de gebruiker zich volledig concentreren op het eigen leerproces. De interface legt dan ook sterk de nadruk op het oefenen van akkoorden en het uitvoeren van verschillende oefeningen.
 
-Bij de tweede interface ligt de nadruk meer op het sociale aspect van gitaarspelen. Gebruikers kunnen vrienden toevoegen, deelnemen aan gezamenlijke oefensessies om zo bovenaan te komen op het leaderboard. Hoewel feedback tijdens het spelen nog steeds een belangrijke rol speelt, wordt er binnen deze interface ook sterk ingezet op sociale interactie en samen leren.
+Bij de **tweede interface** ligt de nadruk meer op het sociale aspect van gitaarspelen. Gebruikers kunnen vrienden toevoegen, deelnemen aan gezamenlijke oefensessies om zo bovenaan te komen op het leaderboard. Hoewel feedback tijdens het spelen nog steeds een belangrijke rol speelt, wordt er binnen deze interface ook sterk ingezet op sociale interactie en samen leren.
 
-De derde interface vormt een combinatie van de eerste twee interfaces. Hierbij wordt zowel aandacht besteed aan het individuele leerproces en de feedback tijdens het oefenen als aan het sociale aspect van gitaarspelen. Op die manier worden de voordelen van zelfstandig leren gecombineerd met de mogelijkheden van sociaal en interactief oefenen.
+De **derde interface** vormt een combinatie van de eerste twee interfaces. Hierbij wordt zowel aandacht besteed aan het individuele leerproces en de feedback tijdens het oefenen als aan het sociale aspect van gitaarspelen. Op die manier worden de voordelen van zelfstandig leren gecombineerd met de mogelijkheden van sociaal en interactief oefenen.
 
 **Interface 1** 
 Positieve punten:
