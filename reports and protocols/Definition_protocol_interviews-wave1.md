@@ -30,10 +30,10 @@ De respondenten van dit onderzoek zijn personen die gitaar willen leren.
 | | | |
 | :--- | :--- | :--- |
 | **Respondent type** | **Interview datum** | **Interview locatie** |
-| student 1 | 24-10-26 | School |
-| Student 2 | 24-10-26 | School | 
-| Student 3 | 24-20-26 | School |
-| Student 4 | 25-10-26 | School |
+| student 1 | 12-11-26 en 19-11-26 | School |
+| Student 2 | 12-11-26 en 19-11-26 | School | 
+| Student 3 | 12-11-26 en 19-11-26 | School |
+| Student 4 | 12-11-26 en 19-11-26 | School |
 
 ---
 
