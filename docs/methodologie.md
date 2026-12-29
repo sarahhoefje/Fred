@@ -16,15 +16,16 @@ Om belangrijke eisen realiseren die het product moet hebben, werd gekeken naar v
 ---
 
 ## Definition
+De definition-fase verliep van begin november tot januari.
+
 ### Wave 1
-Er werd onderzocht wat de beste methode is voor ondersteuning of om feedback te genereren. Dit werd getest door 3 verschillende oplossingen: de Manus-Gloves om feedback te genereren of een add-on en leds in de gitaar om visuele ondersteuning te bieden tijdens het spelen.
+Er werd onderzocht wat de beste methode is voor ondersteuning of om feedback te genereren. Dit werd getest door 3 verschillende oplossingen: de Manus-Gloves om feedback te genereren of een add-on en leds in de gitaar om visuele ondersteuning te bieden tijdens het spelen. De testen zijn bij 4 personen afgenomen.
 
 ### Wave 2
-Ter opvolging van wave 1 hebben we verder getest op de leds in de gitaarhals. Er werden 3 variaten gemaakt van mogelijkheden om de zichtbaarheid van de leds te verbeteren. 
+Ter opvolging van wave 1 hebben we verder getest op de leds in de gitaarhals. Er werden 3 variaten gemaakt van mogelijkheden om de zichtbaarheid van de leds te verbeteren. De testen zijn bij 4 personen afgenomen.
  
-
 ### Wave 3
-In wave 3 werden app-interfaces getest. De eerste versie werd snel afgekeurd door een te kort aan functionele elementen, zoals feedback. Kort daarna werden 3 nieuwe versies gemaakt en getest. Er werd ook hierbij gevraagd wat er positief en negatief opgevat wordt bij de gebruikers. 
+In wave 3 werden app-interfaces getest. De eerste versie werd snel afgekeurd door een te kort aan functionele elementen, zoals feedback. Kort daarna werden 3 nieuwe versies gemaakt en getest. Er werd ook hierbij gevraagd wat er positief en negatief opgevat wordt bij de gebruikers. De interfaces zijn door 5 personen geoordeeld.
 
 
 
